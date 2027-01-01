@@ -3,13 +3,15 @@
 [![Checks](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml/badge.svg)](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml)
 [![Code: GPL-3.0-only](https://img.shields.io/badge/code-GPL--3.0--only-blue.svg)](LICENSE)
 
+[PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [GitHub release](https://github.com/lyullee/gas-facility-robot-sim/releases/tag/v0.1.0a2) · [Zenodo software archive](https://doi.org/10.5281/zenodo.25858698)
+
 **Reusable Python analysis and archived synthetic evaluation for quadruped and humanoid gas-facility inspection.**
 
 Compare fixed patrol with post-alarm resurvey and observation-vantage approach for Unitree Go2 and G1. The study covers five procedural facilities, primarily gas pipelines. Physics research source connects MuJoCo, fixed ONNX locomotion policies, GADEN gas dispersion, point concentration and idealized remote methane line integrals.
 
 [한국어 설명](README.ko.md) · [Quick start](QUICKSTART.md) · [Python API](docs/API_REFERENCE.md) · [User guide](docs/USER_GUIDE.md) · [Results](docs/RESULTS.md)
 
-| Item | Public alpha 0.1.0a1 |
+| Item | Public alpha 0.1.0a2 |
 |---|---|
 | Distribution / import | `gas-facility-robot-sim` / `gas_facility_robot_sim` |
 | Command | `gas-facility-sim` or `python -m gas_facility_robot_sim` |
@@ -31,7 +33,15 @@ This release makes the archived study usable from a source checkout or installed
 
 ## Install
 
-Clone and install the public source. No MuJoCo, ROS, ONNX or gas engine is needed for archive analysis.
+Install the released alpha from PyPI. No MuJoCo, ROS, ONNX or gas engine is needed for archive analysis.
+
+```bash
+python -m pip install gas-facility-robot-sim==0.1.0a2
+gas-facility-sim info
+gas-facility-sim verify
+```
+
+For a source installation or development:
 
 ```bash
 git clone https://github.com/lyullee/gas-facility-robot-sim.git
@@ -47,7 +57,7 @@ gas-facility-sim info
 gas-facility-sim verify
 ```
 
-Wheels and source archives are supplied through [GitHub Releases](https://github.com/lyullee/gas-facility-robot-sim/releases). To install a downloaded wheel offline, check its digest against the accompanying `SHA256SUMS`, then use `python -m pip install --no-index --no-deps path/to/the.whl`. The wheel contains the reviewed public source/data and notices; it contains no external physics engine or policy weights. No PyPI publication or DOI is claimed.
+Wheels and source archives are supplied through [GitHub Releases](https://github.com/lyullee/gas-facility-robot-sim/releases). To install a downloaded wheel offline, check its digest against the accompanying `SHA256SUMS`, then use `python -m pip install --no-index --no-deps path/to/the.whl`. The wheel contains the reviewed public source/data and notices; it contains no external physics engine or policy weights. The Zenodo DOI identifies the preserved software publication, not independent physical validation.
 
 ## First analysis
 

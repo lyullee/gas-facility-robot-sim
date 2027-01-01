@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.0a2 — registry and archive publication
+
+- Prepare production PyPI publication through a repository-scoped OIDC publisher and preserve the same version in Zenodo.
+- Pin PyPI README links/images to the release tag and include DOI citation metadata.
+- Verify exact release distributions and checksums before upload. Read back the production PyPI package into a fresh venv outside the checkout, exercise examples/CLI/report and compare the registry wheel hash.
+- Preserve the synthetic v6 results, external-engine exclusions and scientific limits unchanged. Existing 0.1.0a1 assets remain immutable.
+
 ## Initial public source edition
 
 ### 0.1.0a1 — usable package and account-wide review

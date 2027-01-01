@@ -1,6 +1,7 @@
 include README.md README.ko.md QUICKSTART.md VALIDATION.md LIMITATIONS.md CHANGELOG.md
 include LICENSE LICENSE_SCOPE.md THIRD_PARTY_NOTICES.md CITATION.cff
 include pyproject.toml setup.py release-manifest.json .gitignore .gitattributes .dockerignore
+include .zenodo.json
 graft .github
 graft LICENSES
 graft data

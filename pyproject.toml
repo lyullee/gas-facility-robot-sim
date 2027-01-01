@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gas-facility-robot-sim"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Composable inspection-study APIs, offline results and external robot/gas-runtime integration"
-readme = "README.md"
+readme = "docs/PYPI_README.md"
 requires-python = ">=3.11"
 license = "GPL-3.0-only"
 license-files = ["LICENSE", "LICENSE_SCOPE.md", "THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]

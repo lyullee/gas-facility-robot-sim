@@ -1,0 +1,11 @@
+{
+  "title": "Gas Facility Robot Inspection Simulator: public analysis package and synthetic v6 study",
+  "upload_type": "software",
+  "version": "0.1.0a2",
+  "creators": [{"name": "Lee, Ugwiyeon"}],
+  "description": "Reusable Python APIs, CLI and archived synthetic evaluation for five procedural gas facilities and Go2/G1. Includes 780 paired comparisons and 1560 episode index rows. This publication adds no physical experiments or policy training. Pipeline localization deterioration and matched-time comparisons remain reported. Code is GPL-3.0-only; original synthetic assets are CC BY 4.0; Unitree-derived rendered appearance retains BSD notices. File-specific rights are in LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md. External GADEN/DDA, policy weights, robot mesh originals, site scans, fonts and existing PDFs are excluded. Field validation and fresh-environment full physics replay remain unqualified.",
+  "license": "gpl-3.0-only",
+  "access_right": "open",
+  "keywords": ["gas inspection", "methane", "quadruped", "humanoid", "simulation", "reproducible research"],
+  "related_identifiers": [{"identifier": "https://github.com/lyullee/gas-facility-robot-sim/tree/v0.1.0a2", "relation": "isSupplementTo", "scheme": "url"}]
+}

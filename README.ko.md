@@ -2,7 +2,7 @@
 
 [English](README.md) · **한국어** · [Python API](docs/API_REFERENCE.md)
 
-공개 패키지 버전 **0.1.0a1**은 Python 모듈 `gas_facility_robot_sim`과 명령 `gas-facility-sim`을 제공합니다. 소스에서 `python -m pip install .`로 설치한 뒤 다른 작업 폴더에서도 자료 분석과 오프라인 HTML 보고서를 사용할 수 있습니다. 설치 패키지에 새 물리 엔진이나 보행 정책이 포함되는 것은 아닙니다.
+공개 패키지 버전 **0.1.0a2**은 Python 모듈 `gas_facility_robot_sim`과 명령 `gas-facility-sim`을 제공합니다. 소스에서 `python -m pip install .`로 설치한 뒤 다른 작업 폴더에서도 자료 분석과 오프라인 HTML 보고서를 사용할 수 있습니다. 설치 패키지에 새 물리 엔진이나 보행 정책이 포함되는 것은 아닙니다.
 
 [![Verify source release](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml/badge.svg)](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml)
 [![Code license: GPL-3.0-only](https://img.shields.io/badge/code-GPL--3.0--only-blue.svg)](LICENSE)

@@ -2,6 +2,16 @@
 
 Use Python 3.11 or newer. The archive/analysis/report APIs need no third-party runtime package or gas engine.
 
+Install the published alpha directly:
+
+```bash
+python -m pip install gas-facility-robot-sim==0.1.0a2
+gas-facility-sim info
+gas-facility-sim report --output inspection-report.html
+```
+
+For a source checkout:
+
 ```bash
 git clone https://github.com/lyullee/gas-facility-robot-sim.git
 cd gas-facility-robot-sim
@@ -23,7 +33,7 @@ Open `work/inspection-report.html` in your browser. It embeds five facility view
 For offline installation, download a wheel and its `SHA256SUMS` from [GitHub Releases](https://github.com/lyullee/gas-facility-robot-sim/releases), check the digest, then:
 
 ```bash
-python -m pip install --no-index --no-deps path/to/gas_facility_robot_sim-0.1.0a1-py3-none-any.whl
+python -m pip install --no-index --no-deps path/to/gas_facility_robot_sim-0.1.0a2-py3-none-any.whl
 ```
 
 The command and bundled archive work outside the source directory. If the shell cannot find the command, use `python -m gas_facility_robot_sim` with the same interpreter that installed it.
