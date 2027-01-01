@@ -1,0 +1,29 @@
+{
+  "registry": "https://pypi.org/simple",
+  "package": "gas-facility-robot-sim",
+  "version": "0.1.0a2",
+  "python": "3.12.16",
+  "platform": "Windows",
+  "fresh_venv": true,
+  "source_checkout_used_for_import": false,
+  "pip_cache_used": false,
+  "wheel": "gas_facility_robot_sim-0.1.0a2-py3-none-any.whl",
+  "pypi_file_url": "https://files.pythonhosted.org/packages/77/f1/8cf7b6c66dd42ff4d31487195d079f2648f7ee2467f2239a0212848ca0a6/gas_facility_robot_sim-0.1.0a2-py3-none-any.whl",
+  "sha256": "5dd2d1381e078dd8c1a646b6715cbd807f458b2c938956a0ca07eb0af5657d6a",
+  "pypi_digest_matches": true,
+  "cli_version": "0.1.0a2",
+  "example": {
+    "version": "0.1.0a2",
+    "paired_comparisons": 780,
+    "majority_fused_detected": {
+      "fixed": 224,
+      "adaptive": 224
+    },
+    "procedure_confirmed": 632,
+    "verified_3d_approaches": 441,
+    "facilities": 5,
+    "report_embedded_images": 15,
+    "physics_runtime_imported": false,
+    "payload_hashes_valid": true
+  }
+}

@@ -8,6 +8,7 @@
 | Conditions, units, denominators and decisions | [Methods](METHODS.md) · [한국어](METHODS.ko.md) |
 | Interpret detection, error and approach | [Results](RESULTS.md) · [한국어](RESULTS.ko.md) |
 | Check the evidence | [Verification overview](../VALIDATION.md), [local check record](VALIDATION.md) |
+| Check actual PyPI publication and fresh installs | [Registry verification and receipts](REGISTRY_VERIFICATION.md) |
 | Connect a separately installed engine | [External runtime](EXTERNAL_RUNTIME.md), [reproduction scope](REPRODUCIBILITY.md) |
 | Apply the model appropriately | [Limitations](../LIMITATIONS.md) |
 | Continue research | [Continuation](CONTINUATION.md), [change log](../CHANGELOG.md) |

@@ -597,6 +597,16 @@
       "sha256": "757eec245ac37350dc6f0298db3f21a0016783c49c7acadad24cd61d597c45ee"
     },
     {
+      "path": "docs/evidence/pypi-install-0.1.0a2-linux.json",
+      "bytes": 977,
+      "sha256": "3934399ab69cbb5fa9e53fbfba5c363a265a40e035226ae32003f9e68b29ea0b"
+    },
+    {
+      "path": "docs/evidence/pypi-install-0.1.0a2-windows.json",
+      "bytes": 1008,
+      "sha256": "2291a349554782c648c8e7b8bf3852e61860ac250559c23b844869bb8d4c1ef1"
+    },
+    {
       "path": "docs/evidence/repository-conventions.json",
       "bytes": 17482,
       "sha256": "f67dbe17960fd1e2c5d74695d174f51aeed095a642ab6be01791e5f8cb71ec89"
@@ -713,8 +723,13 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 1578,
-      "sha256": "190736105048217f40f9ed05604ebe05e466c55d3c85cfd63140a41ed683d7ae"
+      "bytes": 1696,
+      "sha256": "de02c4e21600bd73c031e7f4d973463244e55d4806d6ce279cd101e5b6a333fc"
+    },
+    {
+      "path": "docs/REGISTRY_VERIFICATION.md",
+      "bytes": 3499,
+      "sha256": "8300ca30c3e65479410eccece09bf079e7d9edffeaa88961dd2494b66492b625"
     },
     {
       "path": "docs/REPOSITORY_REVIEW.md",
@@ -843,8 +858,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11538,
-      "sha256": "724cf5da57443dfc675659051cea00b5b6f1809ca4ca1e7be5d085f635997e60"
+      "bytes": 11745,
+      "sha256": "c63081624bb9a99977ee000eef0b7113f63f7e3bc6bc98f46b6a678444b15da2"
     },
     {
       "path": "reporting/build_government_brief_v6.py",

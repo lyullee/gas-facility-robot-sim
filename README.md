@@ -137,6 +137,8 @@ gas-facility-sim summarize
 
 CI checks archive consistency, public API contracts, an actual wheel installation outside the checkout, and the offline report. Tests distinguish incomplete noise groups, duplicate pairs and missing estimates. [Validation](VALIDATION.md) separates software/artifact checks, existing-runtime integration and unperformed field validation.
 
+[Production PyPI read-back verification](docs/REGISTRY_VERIFICATION.md) records the completed Windows and Linux clean-environment installs, executed examples and matching published-file hashes for 0.1.0a2.
+
 ## What is included
 
 ```text
