@@ -1,0 +1,1154 @@
+[
+  {
+    "facility": "gas_pipeline",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.002477613893468,
+      -1.9996862791241543,
+      0.3213012924294803
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/go2-global/global.mjb",
+    "model_sha256": "5375d04765e49fd34151e9277da46c398ea1d26d7b137e8f4b1d2bd48a178e3f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.087483443875978,
+      -6.663676951152138,
+      2.72130129242948
+    ],
+    "camera_target_zup_m": [
+      -9.002477613893468,
+      -1.9996862791241543,
+      0.6713012924294803
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "gas_pipeline",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 16.54000000000171,
+    "capture_time_s": 16.54000000000171,
+    "base_xyz_m": [
+      -8.803336976608982,
+      -2.3500924893007915,
+      0.3675077247219444
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/go2-global/global.mjb",
+    "model_sha256": "5375d04765e49fd34151e9277da46c398ea1d26d7b137e8f4b1d2bd48a178e3f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -5.888342806591492,
+      -7.0140831613287755,
+      2.7675077247219444
+    ],
+    "camera_target_zup_m": [
+      -8.803336976608982,
+      -2.3500924893007915,
+      0.7175077247219444
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "gas_pipeline",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 52.000000000017586,
+    "capture_time_s": 52.000000000017586,
+    "base_xyz_m": [
+      -7.317996984827669,
+      -0.9498637207073752,
+      0.36488904979217696
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/go2-global/global.mjb",
+    "model_sha256": "5375d04765e49fd34151e9277da46c398ea1d26d7b137e8f4b1d2bd48a178e3f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.403002814810179,
+      -5.613854392735359,
+      2.7648890497921768
+    ],
+    "camera_target_zup_m": [
+      -7.317996984827669,
+      -0.9498637207073752,
+      0.7148890497921769
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "gas_pipeline",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.014714248063267,
+      -1.999653790750747,
+      0.7837965106455441
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/g1-global/global.mjb",
+    "model_sha256": "3ebbb5a2dce313e20a41c9d1aea2aeffd9758dbd65b1b329e8b829b69669078f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.099720078045777,
+      -6.663644462778731,
+      3.183796510645544
+    ],
+    "camera_target_zup_m": [
+      -9.014714248063267,
+      -1.999653790750747,
+      1.133796510645544
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "gas_pipeline",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 13.220000000001084,
+    "capture_time_s": 13.220000000001084,
+    "base_xyz_m": [
+      -7.592743215680761,
+      -1.0565021695520922,
+      0.7768389910960047
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/g1-global/global.mjb",
+    "model_sha256": "3ebbb5a2dce313e20a41c9d1aea2aeffd9758dbd65b1b329e8b829b69669078f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.677749045663271,
+      -5.720492841580076,
+      3.1768389910960044
+    ],
+    "camera_target_zup_m": [
+      -7.592743215680761,
+      -1.0565021695520922,
+      1.1268389910960046
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "gas_pipeline",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 40.00000000000292,
+    "capture_time_s": 40.00000000000292,
+    "base_xyz_m": [
+      -7.348583553620378,
+      -0.9695703256791526,
+      0.7831200138408775
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/gas_pipeline/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/gas_pipeline/run/models/g1-global/global.mjb",
+    "model_sha256": "3ebbb5a2dce313e20a41c9d1aea2aeffd9758dbd65b1b329e8b829b69669078f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.433589383602888,
+      -5.633560997707136,
+      3.1831200138408775
+    ],
+    "camera_target_zup_m": [
+      -7.348583553620378,
+      -0.9695703256791526,
+      1.1331200138408775
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.002477613893468,
+      -2.9996862791241585,
+      0.3213012924294803
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "stalled",
+    "retest_stations": 0,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/go2-global/global.mjb",
+    "model_sha256": "e24e28ddfd14e2b000be5f953fa16fb4bbd4531f2814d188b4517c17bf5d97d6",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.524542203934153,
+      -6.193131826527855,
+      2.72130129242948
+    ],
+    "camera_target_zup_m": [
+      -9.002477613893468,
+      -2.9996862791241585,
+      0.6713012924294803
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 34.99999999999681,
+    "capture_time_s": 34.99999999999681,
+    "base_xyz_m": [
+      -9.256574095318488,
+      -3.170587616030656,
+      0.383801292063094
+    ],
+    "time_match_error_s": 0.0,
+    "status": "stalled",
+    "retest_stations": 0,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/go2-global/global.mjb",
+    "model_sha256": "e24e28ddfd14e2b000be5f953fa16fb4bbd4531f2814d188b4517c17bf5d97d6",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -3.832088599301753,
+      -2.2623161238522016,
+      2.783801292063094
+    ],
+    "camera_target_zup_m": [
+      -9.256574095318488,
+      -3.170587616030656,
+      0.733801292063094
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 34.99999999999681,
+    "capture_time_s": 34.99999999999681,
+    "base_xyz_m": [
+      -9.256574095318488,
+      -3.170587616030656,
+      0.383801292063094
+    ],
+    "time_match_error_s": 0.0,
+    "status": "stalled",
+    "retest_stations": 0,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/go2-global/global.mjb",
+    "model_sha256": "e24e28ddfd14e2b000be5f953fa16fb4bbd4531f2814d188b4517c17bf5d97d6",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -3.832088599301753,
+      -2.2623161238522016,
+      2.783801292063094
+    ],
+    "camera_target_zup_m": [
+      -9.256574095318488,
+      -3.170587616030656,
+      0.733801292063094
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.014714248063267,
+      -2.999653790750753,
+      0.7837965106455441
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/g1-global/global.mjb",
+    "model_sha256": "67ea8dae00df90ecb097e68ab45273daeba5ebfc4c52f27235e9865cd33bb93b",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.099720078045777,
+      -7.663644462778736,
+      3.183796510645544
+    ],
+    "camera_target_zup_m": [
+      -9.014714248063267,
+      -2.999653790750753,
+      1.133796510645544
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 40.560000000003605,
+    "capture_time_s": 40.560000000003605,
+    "base_xyz_m": [
+      -1.9713999362475039,
+      -2.2743001385370527,
+      0.7807876610585053
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/g1-global/global.mjb",
+    "model_sha256": "67ea8dae00df90ecb097e68ab45273daeba5ebfc4c52f27235e9865cd33bb93b",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      0.9435942337699865,
+      -6.938290810565036,
+      3.1807876610585053
+    ],
+    "camera_target_zup_m": [
+      -1.9713999362475039,
+      -2.2743001385370527,
+      1.1307876610585053
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "regulation_metering",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 72.0000000000136,
+    "capture_time_s": 72.0000000000136,
+    "base_xyz_m": [
+      -4.9409442851647345,
+      -1.4576874981342538,
+      0.7834159070913468
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/regulation_metering/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/regulation_metering/run/models/g1-global/global.mjb",
+    "model_sha256": "67ea8dae00df90ecb097e68ab45273daeba5ebfc4c52f27235e9865cd33bb93b",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -2.025950115147244,
+      -6.121678170162237,
+      3.1834159070913466
+    ],
+    "camera_target_zup_m": [
+      -4.9409442851647345,
+      -1.4576874981342538,
+      1.1334159070913468
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.502477613893468,
+      -5.999686279124145,
+      0.32130129242948025
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "stalled",
+    "retest_stations": 3,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/go2-global/global.mjb",
+    "model_sha256": "ad92d721b336b659677831719c801ce32e04180d2d39a9604ff4fc065a46d266",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.587483443875978,
+      -10.663676951152128,
+      2.72130129242948
+    ],
+    "camera_target_zup_m": [
+      -9.502477613893468,
+      -5.999686279124145,
+      0.6713012924294802
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 34.37999999999605,
+    "capture_time_s": 34.37999999999605,
+    "base_xyz_m": [
+      -3.471875380302488,
+      -1.0345125028494864,
+      0.3714367867153081
+    ],
+    "time_match_error_s": 0.0,
+    "status": "stalled",
+    "retest_stations": 3,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/go2-global/global.mjb",
+    "model_sha256": "ad92d721b336b659677831719c801ce32e04180d2d39a9604ff4fc065a46d266",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -0.5568812102849976,
+      -5.6985031748774695,
+      2.771436786715308
+    ],
+    "camera_target_zup_m": [
+      -3.471875380302488,
+      -1.0345125028494864,
+      0.7214367867153081
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 75.00000000000661,
+    "capture_time_s": 75.00000000000661,
+    "base_xyz_m": [
+      -2.1724674524307543,
+      -0.19300896460480246,
+      0.35381017260286474
+    ],
+    "time_match_error_s": 0.0,
+    "status": "stalled",
+    "retest_stations": 3,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/go2-global/global.mjb",
+    "model_sha256": "ad92d721b336b659677831719c801ce32e04180d2d39a9604ff4fc065a46d266",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      0.742526717586736,
+      -4.856999636632786,
+      2.7538101726028645
+    ],
+    "camera_target_zup_m": [
+      -2.1724674524307543,
+      -0.19300896460480246,
+      0.7038101726028647
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.514714248063267,
+      -5.9996537907507514,
+      0.7837965106455442
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/g1-global/global.mjb",
+    "model_sha256": "4a6ecba35f886e1debf3eece6dfff3617f69682d98db1042e374c216fe3de2ec",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.599720078045777,
+      -10.663644462778734,
+      3.183796510645544
+    ],
+    "camera_target_zup_m": [
+      -9.514714248063267,
+      -5.9996537907507514,
+      1.1337965106455443
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 170.38000000008543,
+    "capture_time_s": 170.38000000008543,
+    "base_xyz_m": [
+      -2.4983101502590337,
+      0.7745762369825203,
+      0.780859944562933
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/g1-global/global.mjb",
+    "model_sha256": "4a6ecba35f886e1debf3eece6dfff3617f69682d98db1042e374c216fe3de2ec",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      0.4166840197584567,
+      -3.889414435045463,
+      3.1808599445629326
+    ],
+    "camera_target_zup_m": [
+      -2.4983101502590337,
+      0.7745762369825203,
+      1.1308599445629328
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 206.0000000002555,
+    "capture_time_s": 206.0000000002555,
+    "base_xyz_m": [
+      -3.976359581951957,
+      0.49909622011165317,
+      0.7837815728428345
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/g1-global/global.mjb",
+    "model_sha256": "4a6ecba35f886e1debf3eece6dfff3617f69682d98db1042e374c216fe3de2ec",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -1.0613654119344664,
+      -4.1648944519163305,
+      3.1837815728428343
+    ],
+    "camera_target_zup_m": [
+      -3.976359581951957,
+      0.49909622011165317,
+      1.1337815728428344
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 21,
+    "capture_time_s": 20.99999999999924,
+    "base_xyz_m": [
+      -8.497142025529191,
+      -2.023736918499718,
+      0.36904158589574754
+    ],
+    "time_match_error_s": 7.602807272633072e-13,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/go2-global/global.mjb",
+    "model_sha256": "880654e93efff12ff11c89339994c0d77e828a20a6049e922b445c4e65315b8f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -5.5821478555117015,
+      -6.687727590527702,
+      2.7690415858957476
+    ],
+    "camera_target_zup_m": [
+      -8.497142025529191,
+      -2.023736918499718,
+      0.7190415858957475
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 91.03999999996923,
+    "capture_time_s": 91.03999999996923,
+    "base_xyz_m": [
+      8.731608790692375,
+      0.025656452478108514,
+      0.37487985395370027
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/go2-global/global.mjb",
+    "model_sha256": "880654e93efff12ff11c89339994c0d77e828a20a6049e922b445c4e65315b8f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      11.646602960709865,
+      -4.638334219549875,
+      2.7748798539537
+    ],
+    "camera_target_zup_m": [
+      8.731608790692375,
+      0.025656452478108514,
+      0.7248798539537002
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 140.01999999994047,
+    "capture_time_s": 140.01999999994047,
+    "base_xyz_m": [
+      5.764186012043958,
+      1.6886980214604155,
+      0.3655072808396042
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/go2-global/global.mjb",
+    "model_sha256": "880654e93efff12ff11c89339994c0d77e828a20a6049e922b445c4e65315b8f",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      11.123337588364368,
+      0.45197073461724435,
+      2.765507280839604
+    ],
+    "camera_target_zup_m": [
+      5.764186012043958,
+      1.6886980214604155,
+      0.7155072808396041
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 69,
+    "capture_time_s": 69.00000000002059,
+    "base_xyz_m": [
+      3.0315180899687317,
+      -1.8358514249452489,
+      0.7780212006167739
+    ],
+    "time_match_error_s": 2.0591528482327703e-11,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/g1-global/global.mjb",
+    "model_sha256": "539f43651588e5a9cd86f5acf3b51f8452a1fb7e253f3c487350b34b8d139da3",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      5.946512259986222,
+      -6.499842096973232,
+      3.178021200616774
+    ],
+    "camera_target_zup_m": [
+      3.0315180899687317,
+      -1.8358514249452489,
+      1.1280212006167738
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 93.85999999996265,
+    "capture_time_s": 93.85999999996265,
+    "base_xyz_m": [
+      6.526157335158734,
+      0.17966226708003555,
+      0.779157441764524
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/g1-global/global.mjb",
+    "model_sha256": "539f43651588e5a9cd86f5acf3b51f8452a1fb7e253f3c487350b34b8d139da3",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      9.441151505176224,
+      -4.484328404947948,
+      3.1791574417645236
+    ],
+    "camera_target_zup_m": [
+      6.526157335158734,
+      0.17966226708003555,
+      1.1291574417645238
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "compression_station",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 126.0199999998877,
+    "capture_time_s": 126.0199999998877,
+    "base_xyz_m": [
+      6.011852550661912,
+      0.2861602754478749,
+      0.7828871511201836
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/compression_station/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/compression_station/run/models/g1-global/global.mjb",
+    "model_sha256": "539f43651588e5a9cd86f5acf3b51f8452a1fb7e253f3c487350b34b8d139da3",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      8.926846720679402,
+      -4.377830396580109,
+      3.1828871511201835
+    ],
+    "camera_target_zup_m": [
+      6.011852550661912,
+      0.2861602754478749,
+      1.1328871511201837
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.002477613893468,
+      -4.999686279124145,
+      0.32130129242948025
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/go2-global/global.mjb",
+    "model_sha256": "4bc35f77c496a4dd09621524eb6b8c4b1332ec8f33d7bdcdff2fb33e9397aebc",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.087483443875978,
+      -9.663676951152128,
+      2.72130129242948
+    ],
+    "camera_target_zup_m": [
+      -9.002477613893468,
+      -4.999686279124145,
+      0.6713012924294802
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 33.45999999999493,
+    "capture_time_s": 33.45999999999493,
+    "base_xyz_m": [
+      -6.9286083220092785,
+      -3.934171437382646,
+      0.3678350219000034
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/go2-global/global.mjb",
+    "model_sha256": "4bc35f77c496a4dd09621524eb6b8c4b1332ec8f33d7bdcdff2fb33e9397aebc",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.0136141519917885,
+      -8.59816210941063,
+      2.7678350219000034
+    ],
+    "camera_target_zup_m": [
+      -6.9286083220092785,
+      -3.934171437382646,
+      0.7178350219000034
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "go2",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 70.00000000001826,
+    "capture_time_s": 70.00000000001826,
+    "base_xyz_m": [
+      -6.3883429692096,
+      -1.9898664513184001,
+      0.3643220027922195
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/go2/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/go2-global/global.mjb",
+    "model_sha256": "4bc35f77c496a4dd09621524eb6b8c4b1332ec8f33d7bdcdff2fb33e9397aebc",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -3.47334879919211,
+      -6.653857123346384,
+      2.7643220027922193
+    ],
+    "camera_target_zup_m": [
+      -6.3883429692096,
+      -1.9898664513184001,
+      0.7143220027922195
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "alarm",
+    "requested_time_s": 1,
+    "capture_time_s": 1.0000000000000007,
+    "base_xyz_m": [
+      -9.014714248063267,
+      -4.9996537907507514,
+      0.7837965106455442
+    ],
+    "time_match_error_s": 6.661338147750939e-16,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/g1-global/global.mjb",
+    "model_sha256": "d7ebb7f57c48917cf26b4b86059732b1216ef47029b5252dc72db7d2b7375272",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -6.099720078045777,
+      -9.663644462778734,
+      3.183796510645544
+    ],
+    "camera_target_zup_m": [
+      -9.014714248063267,
+      -4.9996537907507514,
+      1.1337965106455443
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "resurvey",
+    "requested_time_s": 15.240000000001759,
+    "capture_time_s": 15.240000000001759,
+    "base_xyz_m": [
+      -7.2222952946718735,
+      -3.2309856007873723,
+      0.7795779662781549
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/g1-global/global.mjb",
+    "model_sha256": "d7ebb7f57c48917cf26b4b86059732b1216ef47029b5252dc72db7d2b7375272",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -4.3073011246543835,
+      -7.894976272815356,
+      3.179577966278155
+    ],
+    "camera_target_zup_m": [
+      -7.2222952946718735,
+      -3.2309856007873723,
+      1.1295779662781549
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "vaporizer_supply",
+    "robot": "g1",
+    "scenario": "01_flange_gasket",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 43.00000000000659,
+    "capture_time_s": 43.00000000000659,
+    "base_xyz_m": [
+      -6.402330200558325,
+      -2.017461845391316,
+      0.7836160802720639
+    ],
+    "time_match_error_s": 0.0,
+    "status": "approach_station_confirmed",
+    "retest_stations": 3,
+    "navigation_complete": true,
+    "actual_source_3d_approach": true,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/vaporizer_supply/g1/01_flange_gasket-metec-se-seed17-poses.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/vaporizer_supply/run/models/g1-global/global.mjb",
+    "model_sha256": "d7ebb7f57c48917cf26b4b86059732b1216ef47029b5252dc72db7d2b7375272",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -3.4873360305408343,
+      -6.6814525174193,
+      3.183616080272064
+    ],
+    "camera_target_zup_m": [
+      -6.402330200558325,
+      -2.017461845391316,
+      1.1336160802720638
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "go2",
+    "scenario": "03_vent_cap",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 240,
+    "capture_time_s": 240.0,
+    "base_xyz_m": [
+      -8.999602352402764,
+      7.03525803966443,
+      0.36601295819643903
+    ],
+    "time_match_error_s": 0.0,
+    "status": "no_alarm_budget_complete",
+    "retest_stations": 0,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/go2/fixed-physical-prefix.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/go2-global/global.mjb",
+    "model_sha256": "ad92d721b336b659677831719c801ce32e04180d2d39a9604ff4fc065a46d266",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -8.091330860224316,
+      1.6107725436476938,
+      2.766012958196439
+    ],
+    "camera_target_zup_m": [
+      -8.999602352402764,
+      7.03525803966443,
+      0.716012958196439
+    ],
+    "robot_visibility_samples": 5
+  },
+  {
+    "facility": "tank_storage",
+    "robot": "g1",
+    "scenario": "03_vent_cap",
+    "wind": "metec-se",
+    "seed": 17,
+    "stage": "final",
+    "requested_time_s": 240,
+    "capture_time_s": 240.0,
+    "base_xyz_m": [
+      -8.95226382857161,
+      7.022512266054245,
+      0.7825860623000842
+    ],
+    "time_match_error_s": 0.0,
+    "status": "no_alarm_budget_complete",
+    "retest_stations": 0,
+    "navigation_complete": false,
+    "actual_source_3d_approach": false,
+    "source_pose_file": "/data/rotterdam/gas-facilities-v6-resurvey/tank_storage/g1/fixed-physical-prefix.npz",
+    "physics_model": "/data/rotterdam/gas-facilities-v5/tank_storage/run/models/g1-global/global.mjb",
+    "model_sha256": "4a6ecba35f886e1debf3eece6dfff3617f69682d98db1042e374c216fe3de2ec",
+    "capture_note": "Predetermined scenario 01, SE wind, seed17. Missing intermediate stage uses final state explicitly; no success-based selection.",
+    "camera_revision": 2,
+    "camera_eye_zup_m": [
+      -8.043992336393162,
+      1.5980267700375093,
+      3.182586062300084
+    ],
+    "camera_target_zup_m": [
+      -8.95226382857161,
+      7.022512266054245,
+      1.132586062300084
+    ],
+    "robot_visibility_samples": 5
+  }
+]

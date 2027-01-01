@@ -1,0 +1,31 @@
+{
+  "horizon_s": 240,
+  "source_rate_g_h": 30,
+  "source_count": 12,
+  "seeds": [
+    17,
+    43,
+    89
+  ],
+  "scan_hz": 1,
+  "rays_per_frame": 8,
+  "prewarm_s": 60,
+  "point_threshold_ppm": 0.55,
+  "tdlas_threshold_ppm_m": 5.0,
+  "point_tau_s": 1.0,
+  "point_noise_std_ppm": 0.05,
+  "tdlas_noise_std_ppm_m": 0.3,
+  "inverse_ray_step_m": 0.1,
+  "resurvey_stations": 3,
+  "station_dwell_s": 3,
+  "approach_confirm_s": 5,
+  "approach_xy_standoff_m": 1.0,
+  "actual_source_approach_3d_tol_m": 1.5,
+  "approach_replans_max": 2,
+  "speed_m_s": 0.25,
+  "truth_used_by_planner": false,
+  "fixed_after_patrol": "Hold at the final patrol position and continue measuring to the same 240 s limit.",
+  "adaptive_scan": "After alarm, 4 rays toward current top hypotheses and 4 catalogue-sweep rays; total budget remains 8/s.",
+  "inverse_model": "Same 977-candidate nonnegative-amplitude Gaussian template for both modes, 0.10 m inverse quadrature.",
+  "scope": "Ground locomotion. Upper vents can yield an observation-vantage arrival without actual 3D source proximity."
+}

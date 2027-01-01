@@ -1,0 +1,278 @@
+[
+  {
+    "scenario": "01_flange_gasket",
+    "point_id": "COM-01",
+    "type": "flange_gasket",
+    "component": "flange_1_5",
+    "true_surface_xyz_m": [
+      5.0,
+      0.89,
+      0.95
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      0.89,
+      0.95
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "02_flange_gasket",
+    "point_id": "COM-02",
+    "type": "flange_gasket",
+    "component": "flange_0_1",
+    "true_surface_xyz_m": [
+      -5.0,
+      0.89,
+      0.6
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      0.89,
+      0.6
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "03_flange_gasket",
+    "point_id": "COM-03",
+    "type": "flange_gasket",
+    "component": "flange_2_1",
+    "true_surface_xyz_m": [
+      -5.0,
+      3.89,
+      2.4
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      3.89,
+      2.4
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "04_flange_gasket",
+    "point_id": "COM-04",
+    "type": "flange_gasket",
+    "component": "flange_3_5",
+    "true_surface_xyz_m": [
+      5.0,
+      3.89,
+      3.4
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      3.89,
+      3.4
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "05_valve_packing",
+    "point_id": "COM-05",
+    "type": "valve_packing",
+    "component": "valve_stem_0",
+    "true_surface_xyz_m": [
+      0.0,
+      1.0,
+      1.23
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "effective_release_xyz_m": [
+      0.0,
+      1.0,
+      1.23
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "06_valve_packing",
+    "point_id": "COM-06",
+    "type": "valve_packing",
+    "component": "valve_stem_1",
+    "true_surface_xyz_m": [
+      -2.0,
+      4.0,
+      2.68
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "effective_release_xyz_m": [
+      -2.0,
+      4.0,
+      2.68
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "07_pump_seal",
+    "point_id": "COM-07",
+    "type": "pump_seal",
+    "component": "pump_casing_0",
+    "true_surface_xyz_m": [
+      -4.3,
+      -3.0,
+      0.65
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -4.3,
+      -3.0,
+      0.65
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "08_compressor_seal",
+    "point_id": "COM-08",
+    "type": "compressor_seal",
+    "component": "compressor_0",
+    "true_surface_xyz_m": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "09_instrument_connection",
+    "point_id": "COM-09",
+    "type": "instrument_connection",
+    "component": "instrument_tap",
+    "true_surface_xyz_m": [
+      1.0,
+      3.5,
+      2.7
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      1.0,
+      3.5,
+      2.7
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "10_manway_gasket",
+    "point_id": "COM-10",
+    "type": "manway_gasket",
+    "component": "drum_0",
+    "true_surface_xyz_m": [
+      -1.6,
+      4.0,
+      1.2
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -1.6,
+      4.0,
+      1.2
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "11_drain_cap",
+    "point_id": "COM-11",
+    "type": "drain_cap",
+    "component": "tank_drain",
+    "true_surface_xyz_m": [
+      -7.0,
+      2.85,
+      0.45
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "effective_release_xyz_m": [
+      -7.0,
+      2.85,
+      0.45
+    ],
+    "source_offset_m": 0.0
+  },
+  {
+    "scenario": "12_vent_cap",
+    "point_id": "COM-12",
+    "type": "vent_cap",
+    "component": "vent_1",
+    "true_surface_xyz_m": [
+      0.0,
+      5.0,
+      4.3
+    ],
+    "methane_g_h": 30.0,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "effective_release_xyz_m": [
+      0.0,
+      5.0,
+      4.3
+    ],
+    "source_offset_m": 0.0
+  }
+]

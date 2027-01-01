@@ -1,0 +1,43 @@
+{
+  "facility": "vaporizer_supply",
+  "coordinate_units": "metres",
+  "mission": {
+    "start": [
+      -9,
+      -5,
+      0
+    ],
+    "targets": [
+      [
+        9,
+        -5,
+        0
+      ],
+      [
+        9,
+        5,
+        0
+      ],
+      [
+        -9,
+        5,
+        0
+      ]
+    ],
+    "seconds": 240
+  },
+  "dimensions": {
+    "vaporizer_height_m": 3.4,
+    "fin_spacing_m": 0.2,
+    "fin_width_m": 1.5,
+    "pipe_OD_m": 0.1143
+  },
+  "notes": [
+    "Only gaseous methane leakage on gas-side manifolds is represented.",
+    "No LNG liquid spill, cryogenic evaporation, dense-gas flow, heat-transfer or buoyancy prediction. All module sizes are test assumptions."
+  ],
+  "candidate_count": 977,
+  "representative_sources": 12,
+  "collision_geometry_count": 61,
+  "construction": "Declared test fixture, not an as-built plant or certified gas installation layout."
+}

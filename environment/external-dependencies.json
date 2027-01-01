@@ -1,0 +1,79 @@
+{
+  "components": [
+    {
+      "license": "GPL-3.0; no or-later grant assumed",
+      "bundled": false,
+      "component": "gaden_core",
+      "mode": "Externally installed library and headers only",
+      "repository": "https://github.com/MAPIRlab/gaden_core",
+      "revision": "1a20e35cd5f174ae9675a2ae3c796137a05c4ee5"
+    },
+    {
+      "license": "NOASSERTION: explicit license not found in pinned tree/inspected headers",
+      "bundled": false,
+      "component": "DDA",
+      "mode": "Transitive external dependency; no code/binary/image redistributed",
+      "repository": "https://github.com/PepeOjeda/DDA",
+      "revision": "f0b0675dc39a37a59c0a5c8e5d81efd4957d0c4e"
+    },
+    {
+      "bundled": false,
+      "license": "MIT OR LicenseRef-Happy-Bunny; MIT option noted",
+      "component": "GLM",
+      "repository": "https://github.com/g-truc/glm",
+      "revision": "6f14f4792a0cde5d0cf2c910506724d61cb95834"
+    },
+    {
+      "bundled": false,
+      "license": "MIT",
+      "component": "yaml-cpp",
+      "repository": "https://github.com/jbeder/yaml-cpp",
+      "revision": "2f86d13775d119edbb69af52e5f566fd65c6953b"
+    },
+    {
+      "bundled": false,
+      "license": "BSL-1.0",
+      "component": "Boost.Compute",
+      "repository": "https://github.com/boostorg/compute",
+      "revision": "763f995ed15661701a6ade23159c31747711ed31"
+    },
+    {
+      "bundled": false,
+      "license": "Apache-2.0 plus nested component notices",
+      "component": "libbsc",
+      "repository": "https://github.com/MAPIRlab/gaden_core/tree/1a20e35cd5f174ae9675a2ae3c796137a05c4ee5/third_party/libbsc",
+      "revision": "vendored subtree 36d5e93efe16a5ac24f7ee1324cc2835898b9d27 within pinned GADEN"
+    },
+    {
+      "license": "BSD-3-Clause root; additional per-file notices in broader repository",
+      "bundled": false,
+      "component": "unitree_mujoco models",
+      "derived_images": true,
+      "repository": "https://github.com/unitreerobotics/unitree_mujoco",
+      "revision": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d"
+    },
+    {
+      "bundled": false,
+      "license": "BSD-3-Clause declared in pinned model card; standalone full notice not found",
+      "component": "Go2 flat policy",
+      "repository": "https://huggingface.co/diasAiMaster/unitree-go2-velocity-flat",
+      "revision": "9a723b7ab0784cd86abb942836aa1f208ddde891"
+    },
+    {
+      "bundled": false,
+      "license": "Apache-2.0 root LICENCE; policy-specific additional grant not independently verified",
+      "component": "G1 flat policy",
+      "repository": "https://github.com/unitreerobotics/unitree_rl_mjlab",
+      "revision": "1425b15f73bd4095f0df53709d7c389c3eb9e790"
+    },
+    {
+      "license": "MIT root code; full upstream data rights not asserted",
+      "bundled": false,
+      "component": "DLQ wind reference",
+      "repository": "https://github.com/wsdaniels/DLQ",
+      "two_derived_numeric_vectors": true,
+      "revision": "d289f32264d2d32045a1d486670af9a6dd136c80"
+    }
+  ],
+  "format": "External reference inventory, not a complete SPDX image SBOM"
+}

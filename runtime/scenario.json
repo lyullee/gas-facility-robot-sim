@@ -1,0 +1,15 @@
+{
+  "parts": {"A": 1, "B": 2, "C": 3},
+  "pipe_length_m": 4.0,
+  "pipe_height": 0.85,
+  "pipe_od_m": 0.1143,
+  "flange_od_m": 0.2286,
+  "flange_face_thickness_m": 0.0238,
+  "supports_x_m": [0.35, 3.65],
+  "obstacles": [[-0.9, -0.35, -1.75, -1.15, 0, 0.45]],
+  "patrol": [[6, -1.45], [6, 1.45], [-1.8, 1.45]],
+  "start": [-1.8, -1.45],
+  "wind_xy_m_s": {"metec-se": [0.7396, -0.3259], "metec-nw": [-0.8675, 1.0693]},
+  "mass_flow_g_h": 30,
+  "threshold_ppm": 0.55
+}

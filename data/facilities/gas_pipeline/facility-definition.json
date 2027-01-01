@@ -1,0 +1,44 @@
+{
+  "facility": "gas_pipeline",
+  "coordinate_units": "metres",
+  "mission": {
+    "start": [
+      -9,
+      -2,
+      0
+    ],
+    "targets": [
+      [
+        9,
+        -2,
+        0
+      ],
+      [
+        9,
+        2,
+        0
+      ],
+      [
+        -9,
+        2,
+        0
+      ]
+    ],
+    "seconds": 240
+  },
+  "dimensions": {
+    "pipe_OD_m": 0.1143,
+    "flange_OD_m": 0.2286,
+    "paired_flange_width_m": 0.0476,
+    "pipe_height_m": 0.85,
+    "test_length_m": 16
+  },
+  "notes": [
+    "DN100 / NPS4 dimensional basis reused from the original 4m spool; expanded placement and obstacles are declared assumptions.",
+    "Includes aboveground pipe surfaces only; no claim of detecting buried pipe leakage through soil."
+  ],
+  "candidate_count": 977,
+  "representative_sources": 12,
+  "collision_geometry_count": 38,
+  "construction": "Declared test fixture, not an as-built plant or certified gas installation layout."
+}

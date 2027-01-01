@@ -1,0 +1,97 @@
+{
+  "retrieved_at": "2027-01-01T03:08:58.0220274Z",
+  "sources": [
+    {
+      "name": "unitree-mujoco-LICENSE",
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_mujoco/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d/LICENSE",
+      "status": 200,
+      "bytes": 1559,
+      "sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+    },
+    {
+      "name": "gaden-gitmodules",
+      "url": "https://raw.githubusercontent.com/MAPIRlab/gaden_core/1a20e35cd5f174ae9675a2ae3c796137a05c4ee5/.gitmodules",
+      "status": 200,
+      "bytes": 410,
+      "sha256": "a9ccc6c0118af9767124065fd4a01c699460852ab26a4a47dfbb6f4212085f4f"
+    },
+    {
+      "name": "gaden-LICENSE",
+      "url": "https://raw.githubusercontent.com/MAPIRlab/gaden_core/1a20e35cd5f174ae9675a2ae3c796137a05c4ee5/LICENSE",
+      "status": 200,
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "name": "go2-policy-tree",
+      "url": "https://huggingface.co/api/models/diasAiMaster/unitree-go2-velocity-flat/tree/9a723b7ab0784cd86abb942836aa1f208ddde891?recursive=true",
+      "status": 200,
+      "bytes": 5703,
+      "sha256": "92703533a3f52933a76a1a6a1b5ab46e69369f40178922ca31f15f20307e1123"
+    },
+    {
+      "name": "go2-policy-README",
+      "url": "https://huggingface.co/diasAiMaster/unitree-go2-velocity-flat/resolve/9a723b7ab0784cd86abb942836aa1f208ddde891/README.md",
+      "status": 200,
+      "bytes": 2809,
+      "sha256": "baceff5e40cc1fece5bae4046d19bba446fe0edad27e98a5c811e8cb081a5f25"
+    },
+    {
+      "name": "gaden-tree",
+      "url": "https://api.github.com/repos/MAPIRlab/gaden_core/git/trees/1a20e35cd5f174ae9675a2ae3c796137a05c4ee5?recursive=1",
+      "status": 200,
+      "bytes": 47856,
+      "sha256": "e3a31ee0193234a61048fd3f1a91e7985a61c30a327861aa95c2387fb66862d4"
+    },
+    {
+      "name": "unitree-model-tree",
+      "url": "https://api.github.com/repos/unitreerobotics/unitree_mujoco/git/trees/1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d?recursive=1",
+      "status": 200,
+      "bytes": 205574,
+      "sha256": "d2139b2490802a8adbefd4cd7559a34ec5f1aa82dbbb7184a140411e4c007dc9"
+    },
+    {
+      "name": "sketchfab-model-metadata",
+      "url": "https://api.sketchfab.com/v3/models/6f70ca0e8b254ab58588c600b3b7f4e6",
+      "status": 200,
+      "bytes": 5443,
+      "sha256": "46331dd5ee3832aa4fa5c6d314f068c10a3b060fc8bc14533280b1bedb80e92d"
+    },
+    {
+      "name": "g1-policy-README",
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_mjlab/1425b15f73bd4095f0df53709d7c389c3eb9e790/README.md",
+      "status": 200,
+      "bytes": 9192,
+      "sha256": "77cdf64b75446b710f29e360936ad744b1260b7c7d4d9389cdb73d7adc61016b"
+    },
+    {
+      "name": "dlq-LICENSE",
+      "url": "https://raw.githubusercontent.com/wsdaniels/DLQ/d289f32264d2d32045a1d486670af9a6dd136c80/LICENSE",
+      "status": 200,
+      "bytes": 1072,
+      "sha256": "c885b32e804386a6b84446340646538d21fe893263d166881f5d3a6f9c25fcd7"
+    },
+    {
+      "name": "dlq-README",
+      "url": "https://raw.githubusercontent.com/wsdaniels/DLQ/d289f32264d2d32045a1d486670af9a6dd136c80/README.md",
+      "status": 200,
+      "bytes": 25436,
+      "sha256": "ba78daf7a9b2906e0f74ea17ba831a724fc77dc251dcaf34e19e332cc8b70040"
+    },
+    {
+      "name": "g1-policy-LICENCE",
+      "bytes": 11362,
+      "status": 200,
+      "sha256": "ff28cacaef7b9919a0fb905136cf4ccffba5191522bf5d024c4339932c0edc28",
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_mjlab/1425b15f73bd4095f0df53709d7c389c3eb9e790/LICENCE"
+    },
+    {
+      "name": "dda-real-tree",
+      "bytes": 4179,
+      "status": 200,
+      "sha256": "891a92072a09e7461b001f189c5314e2e7eb261b8c0b57f6f41dff7044b3f896",
+      "url": "https://api.github.com/repos/PepeOjeda/DDA/git/trees/f0b0675dc39a37a59c0a5c8e5d81efd4957d0c4e?recursive=1"
+    }
+  ],
+  "note": "Response hashes refer to private audit evidence, not a declaration that all evidence bodies are bundled."
+}

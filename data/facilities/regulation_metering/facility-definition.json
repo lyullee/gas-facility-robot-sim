@@ -1,0 +1,43 @@
+{
+  "facility": "regulation_metering",
+  "coordinate_units": "metres",
+  "mission": {
+    "start": [
+      -9,
+      -3,
+      0
+    ],
+    "targets": [
+      [
+        9,
+        -3,
+        0
+      ],
+      [
+        9,
+        3,
+        0
+      ],
+      [
+        -9,
+        3,
+        0
+      ]
+    ],
+    "seconds": 240
+  },
+  "dimensions": {
+    "pipe_OD_m": 0.1143,
+    "branch_spacing_m": 1.6,
+    "pipe_height_m": 0.85,
+    "filter_diameter_m": 0.44,
+    "vent_height_m": 3.2
+  },
+  "notes": [
+    "Representative parallel regulator/meter skid external envelope; no pressure-control, flow-meter function or safety design verification."
+  ],
+  "candidate_count": 977,
+  "representative_sources": 12,
+  "collision_geometry_count": 52,
+  "construction": "Declared test fixture, not an as-built plant or certified gas installation layout."
+}

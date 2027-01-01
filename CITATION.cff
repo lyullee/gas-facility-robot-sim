@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this research source and the exact version or commit used. Cite GADEN and the robot/model providers separately."
+title: "Gas Facility Robot Inspection Simulator: procedural facilities and paired post-alarm resurvey study"
+type: software
+repository-code: https://github.com/lyullee/gas-facility-robot-sim
+authors:
+  - family-names: Lee
+    given-names: Ugwiyeon
+    alias: lyullee
+    website: https://github.com/lyullee
+abstract: "Research source and archived synthetic results for five facilities and 780 paired quadruped/humanoid inspection comparisons. Not field validation."
+license: GPL-3.0-only
+keywords:
+  - gas facility inspection
+  - quadruped
+  - humanoid
+  - methane
+  - simulation

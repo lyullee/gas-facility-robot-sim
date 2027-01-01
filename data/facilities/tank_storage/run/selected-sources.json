@@ -1,0 +1,350 @@
+[
+  {
+    "scenario": "01_flange_gasket",
+    "point_id": "TAN-01",
+    "type": "flange_gasket",
+    "component": "outlet_flange_0",
+    "true_surface_xyz_m": [
+      -5.0,
+      -0.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      -0.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -5.0,
+      -0.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "02_valve_packing",
+    "point_id": "TAN-02",
+    "type": "valve_packing",
+    "component": "outlet_valve_0",
+    "true_surface_xyz_m": [
+      -5.0,
+      0.5,
+      0.93
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      0.5,
+      0.9700000000000001
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -5.0,
+      0.5,
+      0.93
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "03_vent_cap",
+    "point_id": "TAN-03",
+    "type": "vent_cap",
+    "component": "vent_0",
+    "true_surface_xyz_m": [
+      -5.0,
+      3.0,
+      5.372
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      3.0,
+      5.412
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -5.0,
+      3.0,
+      5.372
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "04_drain_cap",
+    "point_id": "TAN-04",
+    "type": "drain_cap",
+    "component": "drain_0",
+    "true_surface_xyz_m": [
+      -7.1288,
+      3.0,
+      0.45
+    ],
+    "effective_release_xyz_m": [
+      -7.1688,
+      3.0,
+      0.45
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -7.1288,
+      3.0,
+      0.45
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "05_flange_gasket",
+    "point_id": "TAN-05",
+    "type": "flange_gasket",
+    "component": "outlet_flange_1",
+    "true_surface_xyz_m": [
+      0.0,
+      -0.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      0.0,
+      -0.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      0.0,
+      -0.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "06_valve_packing",
+    "point_id": "TAN-06",
+    "type": "valve_packing",
+    "component": "outlet_valve_1",
+    "true_surface_xyz_m": [
+      0.0,
+      0.5,
+      0.93
+    ],
+    "effective_release_xyz_m": [
+      0.0,
+      0.5,
+      0.9700000000000001
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      0.0,
+      0.5,
+      0.93
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "07_vent_cap",
+    "point_id": "TAN-07",
+    "type": "vent_cap",
+    "component": "vent_1",
+    "true_surface_xyz_m": [
+      0.0,
+      3.0,
+      5.372
+    ],
+    "effective_release_xyz_m": [
+      0.0,
+      3.0,
+      5.412
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      0.0,
+      3.0,
+      5.372
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "08_drain_cap",
+    "point_id": "TAN-08",
+    "type": "drain_cap",
+    "component": "drain_1",
+    "true_surface_xyz_m": [
+      -2.1288,
+      3.0,
+      0.45
+    ],
+    "effective_release_xyz_m": [
+      -2.1688,
+      3.0,
+      0.45
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -2.1288,
+      3.0,
+      0.45
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "09_flange_gasket",
+    "point_id": "TAN-09",
+    "type": "flange_gasket",
+    "component": "outlet_flange_2",
+    "true_surface_xyz_m": [
+      5.0,
+      -0.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      -0.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      5.0,
+      -0.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "10_valve_packing",
+    "point_id": "TAN-10",
+    "type": "valve_packing",
+    "component": "outlet_valve_2",
+    "true_surface_xyz_m": [
+      5.0,
+      0.5,
+      0.93
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      0.5,
+      0.9700000000000001
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      5.0,
+      0.5,
+      0.93
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "11_vent_cap",
+    "point_id": "TAN-11",
+    "type": "vent_cap",
+    "component": "vent_2",
+    "true_surface_xyz_m": [
+      5.0,
+      3.0,
+      5.372
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      3.0,
+      5.412
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      5.0,
+      3.0,
+      5.372
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "12_drain_cap",
+    "point_id": "TAN-12",
+    "type": "drain_cap",
+    "component": "drain_2",
+    "true_surface_xyz_m": [
+      2.8712,
+      3.0,
+      0.45
+    ],
+    "effective_release_xyz_m": [
+      2.8312,
+      3.0,
+      0.45
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      2.8712,
+      3.0,
+      0.45
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "paired_cases_complete": 780,
+  "prefix_checks": 10,
+  "maximum_pose_end_time_error_s": 0.0,
+  "maximum_prefix_restore_error_m": 0.0,
+  "capture_images": 32,
+  "capture_states": 32,
+  "policies_match_v5": true,
+  "expected_matrix_exact": true,
+  "fused_alarm_pairing_exact": true,
+  "physics_branches": 672,
+  "image_pixels": [
+    1920,
+    1080
+  ]
+}

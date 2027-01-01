@@ -1,0 +1,350 @@
+[
+  {
+    "scenario": "01_flange_gasket",
+    "point_id": "VAP-01",
+    "type": "flange_gasket",
+    "component": "flange_0_-6",
+    "true_surface_xyz_m": [
+      -6.0,
+      -1.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      -6.0,
+      -1.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -6.0,
+      -1.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "02_flange_gasket",
+    "point_id": "VAP-02",
+    "type": "flange_gasket",
+    "component": "flange_0_-2",
+    "true_surface_xyz_m": [
+      -2.0,
+      -1.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      -2.0,
+      -1.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -2.0,
+      -1.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "03_flange_gasket",
+    "point_id": "VAP-03",
+    "type": "flange_gasket",
+    "component": "flange_0_2",
+    "true_surface_xyz_m": [
+      2.0,
+      -1.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      2.0,
+      -1.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      2.0,
+      -1.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "04_flange_gasket",
+    "point_id": "VAP-04",
+    "type": "flange_gasket",
+    "component": "flange_0_6",
+    "true_surface_xyz_m": [
+      6.0,
+      -1.1143,
+      0.65
+    ],
+    "effective_release_xyz_m": [
+      6.0,
+      -1.1543,
+      0.65
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      6.0,
+      -1.1143,
+      0.65
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "05_flange_gasket",
+    "point_id": "VAP-05",
+    "type": "flange_gasket",
+    "component": "flange_1_-6",
+    "true_surface_xyz_m": [
+      -6.0,
+      2.8857,
+      3.4
+    ],
+    "effective_release_xyz_m": [
+      -6.0,
+      2.8457,
+      3.4
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -6.0,
+      2.8857,
+      3.4
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "06_flange_gasket",
+    "point_id": "VAP-06",
+    "type": "flange_gasket",
+    "component": "flange_1_-2",
+    "true_surface_xyz_m": [
+      -2.0,
+      2.8857,
+      3.4
+    ],
+    "effective_release_xyz_m": [
+      -2.0,
+      2.8457,
+      3.4
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -2.0,
+      2.8857,
+      3.4
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "07_flange_gasket",
+    "point_id": "VAP-07",
+    "type": "flange_gasket",
+    "component": "flange_1_2",
+    "true_surface_xyz_m": [
+      2.0,
+      2.8857,
+      3.4
+    ],
+    "effective_release_xyz_m": [
+      2.0,
+      2.8457,
+      3.4
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      2.0,
+      2.8857,
+      3.4
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "08_flange_gasket",
+    "point_id": "VAP-08",
+    "type": "flange_gasket",
+    "component": "flange_1_6",
+    "true_surface_xyz_m": [
+      6.0,
+      2.8857,
+      3.4
+    ],
+    "effective_release_xyz_m": [
+      6.0,
+      2.8457,
+      3.4
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      6.0,
+      2.8857,
+      3.4
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "09_valve_packing",
+    "point_id": "VAP-09",
+    "type": "valve_packing",
+    "component": "gas_valve_-4",
+    "true_surface_xyz_m": [
+      -4.0,
+      -1.0,
+      0.93
+    ],
+    "effective_release_xyz_m": [
+      -4.0,
+      -1.0,
+      0.9700000000000001
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      -4.0,
+      -1.0,
+      0.93
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "10_valve_packing",
+    "point_id": "VAP-10",
+    "type": "valve_packing",
+    "component": "gas_valve_4",
+    "true_surface_xyz_m": [
+      4.0,
+      -1.0,
+      0.93
+    ],
+    "effective_release_xyz_m": [
+      4.0,
+      -1.0,
+      0.9700000000000001
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      4.0,
+      -1.0,
+      0.93
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "11_instrument_connection",
+    "point_id": "VAP-11",
+    "type": "instrument_connection",
+    "component": "supply_instrument",
+    "true_surface_xyz_m": [
+      6.0,
+      -1.0,
+      1.3
+    ],
+    "effective_release_xyz_m": [
+      6.0,
+      -1.0,
+      1.34
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      6.0,
+      -1.0,
+      1.3
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  },
+  {
+    "scenario": "12_vent_cap",
+    "point_id": "VAP-12",
+    "type": "vent_cap",
+    "component": "supply_vent",
+    "true_surface_xyz_m": [
+      7.0,
+      3.0,
+      4.0
+    ],
+    "effective_release_xyz_m": [
+      7.0,
+      3.0,
+      4.04
+    ],
+    "source_offset_m": 0.04,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0,
+    "previous_effective_release_xyz_m": [
+      7.0,
+      3.0,
+      4.0
+    ],
+    "source_selection": "Frozen v1 point ID; no reselection based on v2 detector performance"
+  }
+]

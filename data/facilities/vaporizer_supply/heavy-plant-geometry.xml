@@ -1,0 +1,1 @@
+<mujoco><worldbody><geom type="box" pos="0 0 -0.1" size="11.0 7.0 .1" /></worldbody></mujoco>

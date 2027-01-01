@@ -1,0 +1,25 @@
+{
+  "collision_parts": 3942,
+  "subgrid_parts": 3835,
+  "bulk_parts": 107,
+  "occupied_cells": 55657,
+  "partial_cells": 11254,
+  "solid_volume_estimate_m3": 365.1876525878906,
+  "method": "2x2x2 volume quadrature for resolved parts; deterministic volume deposition for thin parts; binary GADEN solidity at >=0.5 fraction; open fraction modulates harmonic face conductivity",
+  "grid": {
+    "low": [
+      -15.0,
+      -11.5,
+      -0.4
+    ],
+    "step": 0.2,
+    "shape": [
+      150,
+      115,
+      37
+    ]
+  },
+  "floor_contact": "Continuous slab with filled visual joints, 1 mm visual groove ignored by contact; no full-depth slots.",
+  "tile_geoms_consolidated": 108,
+  "all_equipment_accessory_solids_retained": true
+}

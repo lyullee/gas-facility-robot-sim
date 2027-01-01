@@ -1,0 +1,39 @@
+{
+  "source_count": 12,
+  "source_rate_g_h": 30.0,
+  "winds": {
+    "metec-se": [
+      0.7396,
+      -0.3259
+    ],
+    "metec-nw": [
+      -0.8675,
+      1.0693
+    ]
+  },
+  "prewarm_s": 60.0,
+  "gas_dt_s": 0.1,
+  "point_response_tau_s": 1.0,
+  "point_noise_std_ppm": 0.05,
+  "point_threshold_ppm": 0.55,
+  "tdlas_range_m": 30.0,
+  "tdlas_threshold_ppm_m": 5.0,
+  "tdlas_noise_std_ppm_m": 0.3,
+  "ray_step_m": 0.1,
+  "rays_per_scan_frame": 8,
+  "scan_frame_s": 1.0,
+  "random_seeds": [
+    17,
+    43,
+    89
+  ],
+  "estimator": "single-source steady Gaussian template fit over all 977 catalogue points, unknown nonnegative amplitude",
+  "tdlas_assumptions": "First opaque voxel is an ideal diffuse reflector; no reflectivity, power budget or vibration model.",
+  "sensor_assumptions": "Noise and point response time are declared test assumptions, not calibrated device specifications.",
+  "replay_scope": "Each floor trajectory is physically simulated but separately initialized. No autonomous stair transfer is credited.",
+  "noise_repeats": "Three sensor-noise realizations on one deterministic GADEN field; not independent wind/turbulence trials.",
+  "physical_geometry_revision": "v5 individual parts",
+  "ray_geometry": "MuJoCo first static geometry intersection, ideal opaque diffuse reflection; all v4 component solids included",
+  "gas_subgrid": "Partial solid fraction modifies harmonic wind conductivity. GADEN binary threshold 0.5; no subcell scattering.",
+  "paired_control": "Same fractional grid and wind method for old/new geometry, with fixed source IDs and thresholds."
+}

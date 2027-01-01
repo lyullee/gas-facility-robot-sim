@@ -1,0 +1,49 @@
+{
+  "facility": "tank_storage",
+  "coordinate_units": "metres",
+  "mission": {
+    "start": [
+      -9.5,
+      -6,
+      0
+    ],
+    "targets": [
+      [
+        -9,
+        -2,
+        0
+      ],
+      [
+        9,
+        -2,
+        0
+      ],
+      [
+        9,
+        7.1,
+        0
+      ],
+      [
+        -9,
+        7.1,
+        0
+      ]
+    ],
+    "seconds": 240
+  },
+  "dimensions": {
+    "tank_diameter_m": 3.6576,
+    "nominal_shell_height_m": 4.572,
+    "base_height_m": 0.3,
+    "vent_tip_m": 5.372,
+    "pipe_OD_m": 0.1143
+  },
+  "notes": [
+    "Three 300bbl-style API12F dimensional envelopes: nominal 12ft diameter and 15ft shell height; placement/nozzles/vents are hypothetical.",
+    "Methane-containing gaseous vent release; this is not a reconstruction of an LNG storage tank."
+  ],
+  "candidate_count": 977,
+  "representative_sources": 12,
+  "collision_geometry_count": 42,
+  "construction": "Declared test fixture, not an as-built plant or certified gas installation layout."
+}

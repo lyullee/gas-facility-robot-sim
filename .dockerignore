@@ -1,0 +1,12 @@
+.git
+work
+downloads
+private
+docs/images
+docs/charts
+**/__pycache__
+**/*.onnx
+**/*.onnx.data
+**/*.pt
+**/*.ttf
+**/*.otf

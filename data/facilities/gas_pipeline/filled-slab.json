@@ -1,0 +1,7 @@
+{
+  "physical_revision": "v5 filled joints",
+  "changed_only": "Floor panel slots consolidated as filled continuous slab contact; all equipment and accessory solids retained. Visual joint grooves <=1 mm.",
+  "diagnostic_runs_preserved": "/data/rotterdam/gas-facilities-v5/gas_pipeline/diagnostics/slotted-floor",
+  "tiles_consolidated": 55,
+  "collision_parts": 1913
+}

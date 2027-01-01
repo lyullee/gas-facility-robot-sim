@@ -1,0 +1,16 @@
+{
+  "format": "Project mission episode catalogue v1; not a claim of RLDS/ROS bag compliance",
+  "episodes": 1560,
+  "state": "Saved qpos/qvel at 1 Hz plus phase-event snapshots; fixed prefix also stores integration state and previous ONNX action at 1 Hz.",
+  "observations": "Fixed path: raw point and 8 line-integral signals plus deterministic noise specification. Adaptive branch: noisy point and maximum line integral per 1 Hz frame; all 8 branch signals were not retained.",
+  "labels": "Offline leak/no-leak, source ID, phase, estimated source and stop outcome. True source labels are not planner observations.",
+  "state_conventions": "MuJoCo qpos: floating-base xyz in meters, quaternion wxyz, joint angles in radians; qvel layout and joint order follow the referenced robot MJB. Gas is background-subtracted ppm, line integrals ppm*m.",
+  "missing_for_low_level_policy_training": [
+    "All 50 Hz controller observations and commands",
+    "All adaptive 8-ray raw measurements and beam endpoint metadata",
+    "Full synchronized RGB/depth streams; screenshots are representative only",
+    "Independent randomized environments and field calibration"
+  ],
+  "split_guidance": "Keep shared physical prefixes and same facility/source variants together; do not randomly split noise seeds or methods into train/test as independent environments.",
+  "scope": "Episode indexing and high-level inspection/localization data preparation. No new policy training was performed."
+}

@@ -1,0 +1,366 @@
+{
+  "packages": [
+    {
+      "name": "absl-py",
+      "version": "2.5.1",
+      "license_expression": "Apache-2.0",
+      "license_metadata_excerpt": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3",
+      "license_expression": null,
+      "license_metadata_excerpt": "BSD 3-Clause License\n\n Copyright (c) 2021-2025, ContourPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with ",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are perm",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "Cython",
+      "version": "3.3.2",
+      "license_expression": null,
+      "license_metadata_excerpt": "Apache-2.0",
+      "license_classifiers": []
+    },
+    {
+      "name": "etils",
+      "version": "1.15.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "fast_simplification",
+      "version": "0.2.0",
+      "license_expression": "MIT",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "license_expression": null,
+      "license_metadata_excerpt": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.68.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "freetype-py",
+      "version": "2.5.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "glfw",
+      "version": "2.11.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "ifcopenshell",
+      "version": "0.9.0.post1",
+      "license_expression": "LGPL-3.0-or-later",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "ImageIO",
+      "version": "2.38.2",
+      "license_expression": "BSD-2-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "imageio-ffmpeg",
+      "version": "0.6.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "BSD-2-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "isodate",
+      "version": "0.7.2",
+      "license_expression": null,
+      "license_metadata_excerpt": "Copyright (c) 2021, Hugo van Kemenade and contributors\nCopyright (c) 2009-2018, Gerhard Weis and contributors\nCopyright (c) 2009, Gerhard Weis\nAll rig",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (also known",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "lark",
+      "version": "1.3.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "license_expression": null,
+      "license_metadata_excerpt": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREEMENT is be",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ]
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "mujoco",
+      "version": "3.3.6",
+      "license_expression": "Apache-2.0",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.24.4",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pillow",
+      "version": "12.1.1",
+      "license_expression": "MIT-CMU",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pip",
+      "version": "24.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "license_expression": null,
+      "license_metadata_excerpt": "3-Clause BSD License",
+      "license_classifiers": []
+    },
+    {
+      "name": "pyglet",
+      "version": "2.1.19",
+      "license_expression": null,
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "PyOpenGL",
+      "version": "3.1.10",
+      "license_expression": null,
+      "license_metadata_excerpt": "",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "license_expression": "MIT",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "pyrender",
+      "version": "0.1.45",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "python-fcl",
+      "version": "0.7.0.11",
+      "license_expression": null,
+      "license_metadata_excerpt": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "rtree",
+      "version": "1.4.1",
+      "license_expression": "MIT",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or wit",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "79.0.1",
+      "license_expression": null,
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "shapely",
+      "version": "2.2.0",
+      "license_expression": "BSD-3-Clause",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "trimesh",
+      "version": "4.10.0",
+      "license_expression": null,
+      "license_metadata_excerpt": "The MIT License (MIT)\n\nCopyright (c) 2023 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof thi",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_expression": null,
+      "license_metadata_excerpt": "Apache-2.0",
+      "license_classifiers": []
+    },
+    {
+      "name": "wheel",
+      "version": "0.46.3",
+      "license_expression": "MIT",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2",
+      "license_expression": "MIT",
+      "license_metadata_excerpt": "",
+      "license_classifiers": []
+    }
+  ],
+  "kind": "Observed installed Python distributions; not a complete image SPDX SBOM"
+}

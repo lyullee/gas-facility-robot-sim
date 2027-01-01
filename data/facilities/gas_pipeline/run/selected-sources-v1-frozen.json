@@ -1,0 +1,278 @@
+[
+  {
+    "scenario": "01_flange_gasket",
+    "point_id": "GAS-01",
+    "type": "flange_gasket",
+    "component": "flange_-7",
+    "true_surface_xyz_m": [
+      -7.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      -7.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "02_flange_gasket",
+    "point_id": "GAS-02",
+    "type": "flange_gasket",
+    "component": "flange_-5",
+    "true_surface_xyz_m": [
+      -5.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      -5.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "03_flange_gasket",
+    "point_id": "GAS-03",
+    "type": "flange_gasket",
+    "component": "flange_-3",
+    "true_surface_xyz_m": [
+      -3.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      -3.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "04_flange_gasket",
+    "point_id": "GAS-04",
+    "type": "flange_gasket",
+    "component": "flange_-1",
+    "true_surface_xyz_m": [
+      -1.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      -1.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "05_flange_gasket",
+    "point_id": "GAS-05",
+    "type": "flange_gasket",
+    "component": "flange_1",
+    "true_surface_xyz_m": [
+      1.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      1.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "06_flange_gasket",
+    "point_id": "GAS-06",
+    "type": "flange_gasket",
+    "component": "flange_3",
+    "true_surface_xyz_m": [
+      3.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      3.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "07_flange_gasket",
+    "point_id": "GAS-07",
+    "type": "flange_gasket",
+    "component": "flange_5",
+    "true_surface_xyz_m": [
+      5.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      5.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "08_flange_gasket",
+    "point_id": "GAS-08",
+    "type": "flange_gasket",
+    "component": "flange_7",
+    "true_surface_xyz_m": [
+      7.0,
+      -0.1143,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      7.0,
+      -0.1143,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "09_valve_packing",
+    "point_id": "GAS-09",
+    "type": "valve_packing",
+    "component": "valve_-4_stem",
+    "true_surface_xyz_m": [
+      -4.0,
+      0.0,
+      1.13
+    ],
+    "effective_release_xyz_m": [
+      -4.0,
+      0.0,
+      1.13
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "10_valve_packing",
+    "point_id": "GAS-10",
+    "type": "valve_packing",
+    "component": "valve_4_stem",
+    "true_surface_xyz_m": [
+      4.0,
+      0.0,
+      1.13
+    ],
+    "effective_release_xyz_m": [
+      4.0,
+      0.0,
+      1.13
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "11_instrument_connection",
+    "point_id": "GAS-11",
+    "type": "instrument_connection",
+    "component": "pressure_tap_-6",
+    "true_surface_xyz_m": [
+      -6.0,
+      -0.25,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      -6.0,
+      -0.25,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  },
+  {
+    "scenario": "12_instrument_connection",
+    "point_id": "GAS-12",
+    "type": "instrument_connection",
+    "component": "pressure_tap_6",
+    "true_surface_xyz_m": [
+      6.0,
+      -0.25,
+      0.85
+    ],
+    "effective_release_xyz_m": [
+      6.0,
+      -0.25,
+      0.85
+    ],
+    "source_offset_m": 0.0,
+    "outward_normal_zup": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "methane_g_h": 30.0
+  }
+]

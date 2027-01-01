@@ -1,0 +1,5 @@
+# Preserve audited byte hashes on Windows and Linux; no checkout normalization.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.png binary
+*.glb binary
+*.npz binary

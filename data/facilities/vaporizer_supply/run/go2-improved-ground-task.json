@@ -1,0 +1,66 @@
+{
+  "name": "matched_ground",
+  "start": [
+    -9,
+    -5,
+    0
+  ],
+  "goals": [
+    [
+      -9.1,
+      -5.1,
+      0
+    ],
+    [
+      8.900000000000002,
+      -5.1,
+      0
+    ],
+    [
+      8.900000000000002,
+      -5.1,
+      0
+    ],
+    [
+      8.900000000000002,
+      4.9,
+      0
+    ],
+    [
+      8.900000000000002,
+      4.9,
+      0
+    ],
+    [
+      -9.1,
+      4.9,
+      0
+    ]
+  ],
+  "yaw": 0.0,
+  "seconds": 240,
+  "controller": "improved",
+  "goal_tolerance_m": 0.18,
+  "arm_tuck_rad": null,
+  "mission_region_targets": [
+    [
+      9,
+      -5,
+      0
+    ],
+    [
+      9,
+      5,
+      0
+    ],
+    [
+      -9,
+      5,
+      0
+    ]
+  ],
+  "common_speed_m_s": 0.25,
+  "planner": "A* full-detail foot-to-body projected collision solids; original support and .55/.38 m footprint clearances",
+  "source_truth_used_by_planner": false,
+  "physical_revision": "v5"
+}
