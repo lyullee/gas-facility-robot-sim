@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gas-facility-robot-sim"
+version = "0.1.0a1"
+description = "Composable inspection-study APIs, offline results and external robot/gas-runtime integration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "LICENSE_SCOPE.md", "THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]
+authors = [{name = "Ugwiyeon Lee"}]
+dependencies = []
+keywords = ["robotics", "methane", "inspection", "quadruped", "humanoid", "simulation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Repository = "https://github.com/lyullee/gas-facility-robot-sim"
+Documentation = "https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/README.md"
+Issues = "https://github.com/lyullee/gas-facility-robot-sim/issues"
+
+[project.scripts]
+gas-facility-sim = "gas_facility_robot_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gas_facility_robot_sim"]

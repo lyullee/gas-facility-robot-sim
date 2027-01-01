@@ -7,7 +7,7 @@ root = Path(__file__).resolve().parents[1]
 rows = []
 for p in sorted(root.rglob('*')):
     rel = p.relative_to(root)
-    if any(x in rel.parts for x in ('.git', '__pycache__', 'work')) or p.name == 'release-manifest.json':
+    if any(x in rel.parts for x in ('.git', '__pycache__', 'work', 'build', 'dist', '.venv', '.pytest_cache', 'wheelhouse')) or any(x.endswith('.egg-info') for x in rel.parts) or p.name == 'release-manifest.json':
         continue
     if p.is_symlink():
         raise SystemExit(f'Refusing a symlink: {rel}')

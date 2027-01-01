@@ -1,0 +1,561 @@
+{
+  "repositories": [
+    {
+      "name": "adm1-tea-lca",
+      "url": "https://github.com/lyullee/adm1-tea-lca",
+      "tree_sha": "e55bcb743653e0d6cf542723e6c91778196a9296",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [
+        "docs/README_KO.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "ammonia-safety-portfolios",
+      "url": "https://github.com/lyullee/ammonia-safety-portfolios",
+      "tree_sha": "aa5a92735e7656f80483cfd975463bfa56436a89",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish-pypi.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": false
+    },
+    {
+      "name": "ammonia-supply-risk",
+      "url": "https://github.com/lyullee/ammonia-supply-risk",
+      "tree_sha": "60eeb5b98a07936ea25f8518d87494cf60d46d39",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "api581-risk-analysis",
+      "url": "https://github.com/lyullee/api581-risk-analysis",
+      "tree_sha": "8948138a5c61bb14468717bc4ebc8f90177fa547",
+      "root_pyproject": true,
+      "citation": false,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "degadisx",
+      "url": "https://github.com/lyullee/degadisx",
+      "tree_sha": "ddc2694f2638138f5dd7cd17dbd73ab08db6c1e9",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/pypi-publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "degali",
+      "url": "https://github.com/lyullee/degali",
+      "tree_sha": "0de94a6d718256f0a913c236b8ea5ec8901d0603",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/release.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "DynamicLH2PoolX",
+      "url": "https://github.com/lyullee/DynamicLH2PoolX",
+      "tree_sha": "5a449421380ddb9e5d1070fe15551f77e0159c07",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "gas-facility-robot-sim",
+      "url": "https://github.com/lyullee/gas-facility-robot-sim",
+      "tree_sha": "a17ca91591f65d81d2a33eb5953e852998878277",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "h2physics",
+      "url": "https://github.com/lyullee/h2physics",
+      "tree_sha": "1e020ac843fa389b285f7538f9865d1e212515f8",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/physics-enhancements.yml",
+        ".github/workflows/release.yml"
+      ],
+      "translation_files": [
+        "README_KO.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "human-reliability-toolkit",
+      "url": "https://github.com/lyullee/human-reliability-toolkit",
+      "tree_sha": "f2705e2250fa9848da0991462faed6c845fb7355",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [
+        "README_KO.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "hydrogen-local-energetics",
+      "url": "https://github.com/lyullee/hydrogen-local-energetics",
+      "tree_sha": "b44433064a40a1b83d06425956523c4707be2b5a",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "hydrogen-mlip-md",
+      "url": "https://github.com/lyullee/hydrogen-mlip-md",
+      "tree_sha": "c8a671d654f5a3ae6d7f9694cd634da215706193",
+      "root_pyproject": true,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "hydrogen-station-sim",
+      "url": "https://github.com/lyullee/hydrogen-station-sim",
+      "tree_sha": "9ad3e0fb7cfc73acf72ea0b16fdc30062d1f2c78",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/priority-validation.yml",
+        ".github/workflows/publish-pypi.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lh2-process-simulator",
+      "url": "https://github.com/lyullee/lh2-process-simulator",
+      "tree_sha": "14c948b7856137290136ebc9b21063e6ff9eba53",
+      "root_pyproject": true,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lh2-psv-tno-risk",
+      "url": "https://github.com/lyullee/lh2-psv-tno-risk",
+      "tree_sha": "9067d5828c4661e998ff1e57eb48710f0c2462dd",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lh2dt_models",
+      "url": "https://github.com/lyullee/lh2dt_models",
+      "tree_sha": "aaec95a80b2c2c9df499512db3f26402880dc46d",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish-pypi.yml",
+        ".github/workflows/test-and-build.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lh2poolx",
+      "url": "https://github.com/lyullee/lh2poolx",
+      "tree_sha": "9ef50fabb1ac4bfa717e94afd696a49d51718d0e",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lpg-fire-simulator",
+      "url": "https://github.com/lyullee/lpg-fire-simulator",
+      "tree_sha": "f88a355c16cf7c6b251b59417095ec865836c220",
+      "root_pyproject": false,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "lyullee",
+      "url": "https://github.com/lyullee/lyullee",
+      "tree_sha": "f7c9eefca0387a76d982ac5e67a88832b82e10a8",
+      "root_pyproject": false,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [
+        "docs/i18n/README.de.md",
+        "docs/i18n/README.es.md",
+        "docs/i18n/README.fr.md",
+        "docs/i18n/README.hi.md",
+        "docs/i18n/README.ja.md",
+        "docs/i18n/README.ko.md",
+        "docs/i18n/README.zh-CN.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "lyullee.github.io",
+      "url": "https://github.com/lyullee/lyullee.github.io",
+      "tree_sha": "4d7df52e5ae0f40d846f58f2cc0b1044f3d17e5b",
+      "root_pyproject": false,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "materials-corrosion-toolkit",
+      "url": "https://github.com/lyullee/materials-corrosion-toolkit",
+      "tree_sha": "36e4c022f2437cde09d8a60cbf4d980cb5eb7a04",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [
+        "docs/extension_requests/README_KO.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "monitoring-diagnostics-toolkit",
+      "url": "https://github.com/lyullee/monitoring-diagnostics-toolkit",
+      "tree_sha": "60d933d0dab7a600698539c333bc203dab937cff",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/restore-source.yml"
+      ],
+      "translation_files": [
+        "README.ko.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "nbcp-magnetocaloric-quantum-spectral-flow",
+      "url": "https://github.com/lyullee/nbcp-magnetocaloric-quantum-spectral-flow",
+      "tree_sha": "15e070d0b69cbe06bb48f814ea3015a9667bd93b",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "pha-core-public",
+      "url": "https://github.com/lyullee/pha-core-public",
+      "tree_sha": "9bc6281c5f69543b1d15e2d35196f78c01c7e0ca",
+      "root_pyproject": true,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "pifira",
+      "url": "https://github.com/lyullee/pifira",
+      "tree_sha": "7fe7e7fa138c89a135b33b82e80bfac1dd2588d2",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "pipeline-safety-toolkit",
+      "url": "https://github.com/lyullee/pipeline-safety-toolkit",
+      "tree_sha": "5e6f12a6cf5b62b17655c5cae5abaa4f68e74764",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "piping-core",
+      "url": "https://github.com/lyullee/piping-core",
+      "tree_sha": "2034f5397de0a7c8f29e9462de5a2b12fd76b687",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "piping-core-h2",
+      "url": "https://github.com/lyullee/piping-core-h2",
+      "tree_sha": "9686c2c5d74614d071d9ef2f1695d3760f6b34cc",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": false
+    },
+    {
+      "name": "plantdesign-toolkit",
+      "url": "https://github.com/lyullee/plantdesign-toolkit",
+      "tree_sha": "ca22597d0cb351a56467e5dbfb8991fe604b85f6",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/release.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "plumeswift",
+      "url": "https://github.com/lyullee/plumeswift",
+      "tree_sha": "7eb4772f37f90a3ddedcd90846df0e51a4912ac1",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/release.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "pressure-vessel-core",
+      "url": "https://github.com/lyullee/pressure-vessel-core",
+      "tree_sha": "3a6124643e2fa4df45592f5f76db71fe8c6e5a87",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": false
+    },
+    {
+      "name": "prism",
+      "url": "https://github.com/lyullee/prism",
+      "tree_sha": "779093b4221532e408e73ae81589b9eb4d435f02",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish-pypi.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [
+        "README_ko.md",
+        "lh2-tno/README_ko.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "prism-dynasense",
+      "url": "https://github.com/lyullee/prism-dynasense",
+      "tree_sha": "6bd781827afad02b3b2d866fc82ad8db00fd5b44",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/ci.yml"
+      ],
+      "translation_files": [
+        "README_ko.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "process-monitoring-toolkit",
+      "url": "https://github.com/lyullee/process-monitoring-toolkit",
+      "tree_sha": "10652d97abda978e216a77828ba76d3c10c0088c",
+      "root_pyproject": true,
+      "citation": false,
+      "workflows": [
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "process-risk-consequence-toolkit",
+      "url": "https://github.com/lyullee/process-risk-consequence-toolkit",
+      "tree_sha": "a2fb023e8f9daf08d06c3516b7677e97f8134ca2",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "psa-dyna",
+      "url": "https://github.com/lyullee/psa-dyna",
+      "tree_sha": "81e91a4c5687a04c8271a35d4ec6142778567681",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "psa-qae-resource-audit",
+      "url": "https://github.com/lyullee/psa-qae-resource-audit",
+      "tree_sha": "f2eaba7ee80f946985fcac4d148ff31582e4068c",
+      "root_pyproject": false,
+      "citation": true,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "qsafety-qae",
+      "url": "https://github.com/lyullee/qsafety-qae",
+      "tree_sha": "9bf4413e9743df290aea9bc730570af8c9d3b4a2",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "rotorvibe",
+      "url": "https://github.com/lyullee/rotorvibe",
+      "tree_sha": "c733439e0a9fe3624828c59ed88be817bace1cbd",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/import-reviewed.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/verify.yml"
+      ],
+      "translation_files": [
+        "README.ko.md"
+      ],
+      "navigation_markers": true
+    },
+    {
+      "name": "saga-py",
+      "url": "https://github.com/lyullee/saga-py",
+      "tree_sha": "f624f7a8ac1d8401570a7a96104432943a99d932",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "saga-sts",
+      "url": "https://github.com/lyullee/saga-sts",
+      "tree_sha": "470c666821c122c4ae4aa6522e48382a7b3132f2",
+      "root_pyproject": false,
+      "citation": false,
+      "workflows": [],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "slabx",
+      "url": "https://github.com/lyullee/slabx",
+      "tree_sha": "4f9842cb4bbf0fab287bb45dbbc9eb0f83f496de",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/pypi-publish.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "slabx-lh2",
+      "url": "https://github.com/lyullee/slabx-lh2",
+      "tree_sha": "3633f600fe398e212f898620f3a7a4d5885e373f",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/tests.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": true
+    },
+    {
+      "name": "SwiftFlowDispersion",
+      "url": "https://github.com/lyullee/SwiftFlowDispersion",
+      "tree_sha": "b0bb751746c41ffe762985d82bfce7c392187dfd",
+      "root_pyproject": true,
+      "citation": true,
+      "workflows": [
+        ".github/workflows/release.yml"
+      ],
+      "translation_files": [],
+      "navigation_markers": false
+    }
+  ],
+  "public_repositories": 44,
+  "scope": "All public repository trees and root READMEs, not all source implementations",
+  "errors": 0,
+  "reviewed_at": "2027-01-01T03:47:56.8064414Z"
+}

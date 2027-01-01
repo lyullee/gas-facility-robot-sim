@@ -1,44 +1,44 @@
-# 보관 결과와 해석
+# Archived results and interpretation
 
-공개 준비 과정에서는 새 물리 실험이나 학습을 실행하지 않았다. 다음은 보관된 v6 데이터를 재집계한 결과다.
+[한국어](RESULTS.ko.md). Publication/interface changes did not run a new physical experiment or train a policy.
 
-## 전체 집계
+## Aggregate results
 
-780쌍 중 누출은 720쌍, 비누출은 60쌍이다. 융합 검지 과반 조건은 두 방식 모두 224/240이다. 경보 전 순찰을 공유하므로 검지율 개선을 재측정의 성과로 제시하지 않는다.
+The archive contains 780 pairs: 720 leak and 60 non-leak pairs. Majority fused detection is **224/240 in both methods**. Because pre-alarm patrol is shared, this is not evidence that post-alarm resurvey improves initial detection.
 
-적응 대응에서 재측정 3곳·관측지점 도착·확인은 632/720회(87.8%), 위 절차와 최종 실제 누출원 1.5m 근접까지 만족한 것은 441/720회(61.3%)다. 누출 시험의 나머지 종료 상태는 전도 9, 정체 13, 시간 종료 17, 무경보 시간 종료 48, 몸체 접촉 1회다. 비누출에서는 각 방식 0/60회 경보였으며, 현장 장기 오경보 확률을 입증하지 않는다.
+Adaptive response completed three resurvey stations, vantage arrival and confirmation in **632/720 trials (87.8%)**. Completed procedure plus final actual-source 3D proximity within 1.5 m occurred in **441/720 (61.3%)**. Remaining leak-trial statuses are fall 9, stall 13, budget complete 17, no-alarm budget complete 48, body collision 1. Non-leak alarms were 0/60 per method, not a measured long-term field false-alarm rate.
 
-## 시설·로봇별 융합 위치 오차
+## Fused localization error by facility and robot
 
-다음은 보관된 `comparison-summary.json`의 시설·로봇별 평균(m)이다. 두 방식 모두 추정값이 있는 대응 시험을 집계하며 미검지를 0m로 넣지 않는다. 종료 시점은 방식별로 다를 수 있다.
+Means in m, using paired trials with estimates in both methods. Missing detections are not assigned zero error. The two endpoint columns can have different measurement durations.
 
-| 시설 | 로봇 | 고정 순찰 종료 | 재측정 종료 | 고정 순찰: 재측정 종료와 같은 측정시각 |
+| Facility | Robot | Fixed endpoint | Adaptive endpoint | Fixed at adaptive end time |
 |---|---|---:|---:|---:|
-| 가스배관 | Go2 | 0.325 | 0.506 | 0.129 |
-| 가스배관 | G1 | 0.267 | 0.460 | 0.085 |
-| 정압·계량 | Go2 | 0.847 | 0.280 | 0.629 |
-| 정압·계량 | G1 | 0.440 | 0.239 | 0.336 |
-| 저장탱크 | Go2 | 1.851 | 0.813 | 1.255 |
-| 저장탱크 | G1 | 1.493 | 0.710 | 0.897 |
-| 압축기 | Go2 | 1.431 | 0.618 | 1.008 |
-| 압축기 | G1 | 1.035 | 0.383 | 0.430 |
-| 기화·공급 | Go2 | 0.387 | 0.170 | 0.135 |
-| 기화·공급 | G1 | 0.240 | 0.172 | 0.073 |
+| Pipeline | Go2 | 0.325 | 0.506 | 0.129 |
+| Pipeline | G1 | 0.267 | 0.460 | 0.085 |
+| Regulation/metering | Go2 | 0.847 | 0.280 | 0.629 |
+| Regulation/metering | G1 | 0.440 | 0.239 | 0.336 |
+| Tank storage | Go2 | 1.851 | 0.813 | 1.255 |
+| Tank storage | G1 | 1.493 | 0.710 | 0.897 |
+| Compression | Go2 | 1.431 | 0.618 | 1.008 |
+| Compression | G1 | 1.035 | 0.383 | 0.430 |
+| Vaporizer/supply | Go2 | 0.387 | 0.170 | 0.135 |
+| Vaporizer/supply | G1 | 0.240 | 0.172 | 0.073 |
 
-두 방식 모두 추정값이 있는 **672개 대응 시험**을 같은 비중으로 평균한 종료 시점 위치 오차는 `0.792 → 0.422m`이다. 같은 측정시각으로 맞춘 고정 순찰 오차는 `0.471m`로, 이때 비교는 `0.471 → 0.422m`이다. 종료 시각 차이를 고려하면 개선 폭이 작아진다.
+Across the **672 common-estimate pairs**, equal trial weighting gives endpoint mean error **0.792 → 0.422 m**. The fixed mean matched to adaptive end time is **0.471 m**, so the equal-time comparison is **0.471 → 0.422 m**. Accounting for duration reduces the apparent improvement.
 
-시설·로봇 10개 평균을 같은 비중으로 다시 평균하면 종료 시점 값은 약 `0.832 → 0.435m`가 된다. 이 값은 개별 시험 가중 평균과 산식이 다르다. `scripts/summarize_results.py`는 **개별 시험 가중 평균과 포함 건수**를 명시해 출력한다. 평균 산식이 다른 값을 동일한 성능 지표처럼 혼용하지 않는다.
+Giving each of the ten facility/robot averages equal weight instead produces approximately **0.832 → 0.435 m**. This is a different averaging convention. The public API explicitly reports trial-weighted means and common trial counts.
 
-배관에서는 관측지점 접근을 완료해도 두 로봇의 위치 추정 오차가 증가했다. 기화·공급에서도 종료 시점 평균은 개선되지만 동일 측정시각의 고정 순찰이 더 정확하다. 따라서 “모든 시설에서 재측정이 항상 더 정확하다”는 결론은 성립하지 않는다. 위치 추정·정보 수집 지점 선택·종료 조건이 후속 보완 대상이다.
+Pipeline errors increase for both robots despite completed observation-vantage procedures. Vaporizer/supply endpoints improve, while fixed patrol at the matched time is more accurate. Therefore the study does not establish that resurvey always improves localization. Information-value station selection, sensor height, candidate bias and stopping criteria remain priorities.
 
-![배관 경로 비교](charts/gas_pipeline_routes.png)
+![Pipeline route comparison](charts/gas_pipeline_routes.png)
 
-## 학습자료의 범위
+## Learning-data boundary
 
-`learning-episode-index.csv`의 1,560개는 점검 실행 기록 목록이다. 실제 원시 궤적 파일을 이 저장소에 모두 배포한 것이 아니다. 목록에 기록된 상대 경로는 개인 작업공간에 보존된 원시 파일을 참조하며 공개 저장소에는 일부가 없다.
+The 1,560-row episode index catalogues paired-method records. Some paths refer to raw files retained outside this public release. It does not distribute all underlying observations/actions or represent 1,560 independent environments.
 
-저수준 보행 학습에 필요한 50Hz 전체 관측·행동, 적응 분기의 레이저 8개 원시 신호 전체, 동기화 RGB·깊이 영상은 부족하다. 완성된 RLDS/ROS bag 데이터셋이나 즉시 학습 가능한 대규모 독립 환경으로 표현하지 않는다. 공유 순찰·같은 시설·같은 누출의 방식/잡음 반복을 무작위로 나눠 학습·평가에 동시에 넣으면 누수가 발생할 수 있다.
+Complete 50 Hz controller observations/actions, all eight adaptive raw beam channels and synchronized RGB/depth streams were not retained. This is not a fully qualified RLDS/ROS bag or ready-to-train low-level policy dataset. Shared physics prefixes and facility/source/method/noise variants must be grouped to avoid train/test leakage.
 
-## 후속 연구 우선순위
+## Next evidence
 
-배관을 주 대상으로 후보 편향과 센서 높이, 재측정 위치의 정보 가치, 조기 종료 기준을 개선하고 같은 시험 행렬로 다시 비교한다. 이후 난류·위치 추정 오차·센서 현실화·실제 탑재물·현장 참조 측정으로 가정을 검증한다. 실물 로봇 구매나 위험구역 투입의 판단 자료로 쓰려면 별도 현장 안전 검토와 단계적 실증이 필요하다.
+Improve pipeline localization under the unchanged benchmark first, then examine independent source candidates, wind/pose/sensor variability and physically calibrated references. Real hardware and hazardous-area deployment need separate staged site-safety and field validation.

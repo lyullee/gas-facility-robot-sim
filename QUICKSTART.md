@@ -1,24 +1,58 @@
-# Quick start / 빠른 시작
+# Quick start
 
-Python 3.11 이상에서 저장 결과를 확인하는 경로다. 이 명령에는 추가 패키지·가스 엔진·정책 가중치가 필요하지 않으며 새 물리 실험은 실행하지 않는다.
+Use Python 3.11 or newer. The archive/analysis/report APIs need no third-party runtime package or gas engine.
 
 ```bash
 git clone https://github.com/lyullee/gas-facility-robot-sim.git
 cd gas-facility-robot-sim
-python scripts/summarize_results.py
+python -m venv .venv
+```
+
+Activate on Linux/macOS with `source .venv/bin/activate`, or in Windows PowerShell with `.\.venv\Scripts\Activate.ps1`.
+
+```bash
+python -m pip install .
+gas-facility-sim info
+gas-facility-sim verify
+gas-facility-sim summarize
+gas-facility-sim report --output work/inspection-report.html
+```
+
+Open `work/inspection-report.html` in your browser. It embeds five facility views and ten robot captures, with archived results and attribution. It does not start a live physics run. Existing output files are not replaced.
+
+For offline installation, download a wheel and its `SHA256SUMS` from [GitHub Releases](https://github.com/lyullee/gas-facility-robot-sim/releases), check the digest, then:
+
+```bash
+python -m pip install --no-index --no-deps path/to/gas_facility_robot_sim-0.1.0a1-py3-none-any.whl
+```
+
+The command and bundled archive work outside the source directory. If the shell cannot find the command, use `python -m gas_facility_robot_sim` with the same interpreter that installed it.
+
+## First Python call
+
+```python
+from gas_facility_robot_sim import load_trials, summarize_trials
+
+summary = summarize_trials(load_trials())
+print(summary['paired_comparisons'])  # 780
+```
+
+See [API contracts](docs/API_REFERENCE.md) and [the complete example](examples/first_analysis.py) for subsets, units and missing estimates. To check the source checkout after installation:
+
+```bash
 python scripts/verify_release.py
 python -m unittest discover -s tests -v
 ```
 
-Windows에서 Python 명령이 Microsoft Store 별칭으로만 연결되어 있다면 실제 Python 3.11 이상을 설치한 후 해당 인터프리터로 실행한다. Linux/macOS에서는 설치에 따라 `python3`를 사용할 수 있다.
+## Find inputs and evidence
 
-| 먼저 확인할 항목 | 위치 |
+| Need | Location |
 |---|---|
-| 780쌍·720쌍·1,560개 목록의 의미 | [시험 방법](docs/METHODS.md) |
-| 시설·로봇별 오차와 검지·접근 결과 | [결과 해석](docs/RESULTS.md) |
-| 시설 형상·대표 누출 위치 | `data/facilities/<facility>/` |
-| 스프레드시트로 읽을 비교표 | `data/results/condition-comparison.csv`, `trial-comparison.csv` |
-| 실제 저장 자세의 대표 캡처 | `docs/images/` |
-| 외부 설치를 연결해 새 물리 실험 준비 | [외부 연결](docs/EXTERNAL_RUNTIME.md), [재현 범위](docs/REPRODUCIBILITY.md) |
+| Meaning of 780 pairs / 720 leak pairs / 1,560 index rows | [Methods](docs/METHODS.md) |
+| Per-facility/robot detection and localization | [Results](docs/RESULTS.md) |
+| Procedural scene and prescribed releases | `data/facilities/<facility>/` or `facility_catalog()` |
+| Spreadsheet comparisons | `data/results/condition-comparison.csv`, `trial-comparison.csv` |
+| Saved simulation-pose captures | `docs/images/` |
+| Prepare a new physical run | [External integration](docs/EXTERNAL_RUNTIME.md), [reproduction scope](docs/REPRODUCIBILITY.md) |
 
-전체 원시 궤적과 외부 GADEN/DDA·로봇 모델·보행 정책은 포함하지 않는다. 새 컴퓨터에서 전체 물리 실험을 재현한 검증과 실물 로봇 검증은 별도 과제다.
+Full raw traces, external GADEN/DDA, vendor mesh originals and ONNX weights are not bundled. Fresh-environment whole-matrix physics replay and real robot validation remain separate tasks. [한국어 안내](README.ko.md)

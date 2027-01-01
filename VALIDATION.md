@@ -11,7 +11,9 @@ python scripts/verify_release.py
 python -m unittest discover -s tests -v
 ```
 
-Four tests check majority detection against the condition export, retained pipeline error deterioration, two-method episode grouping, and saved aggregate agreement. The integrity checker also validates the 780-pair matrix and declares the five omitted recomputable wind caches.
+Four archive tests check majority detection against the condition export, retained pipeline error deterioration, two-method episode grouping, and saved aggregate agreement. Eight additional public-API tests check installed archive behavior, partial noise groups, duplicate keys, absent/nonfinite estimates, pipeline subsets, scene resources and attributed non-overwriting reports. Install the project first with `python -m pip install .`.
+
+CI builds and installs the wheel, then runs an isolated interpreter outside the checkout to verify bundled data, hashes, CLI availability and an HTML report without importing MuJoCo/ONNX. The matrix covers Python 3.11 and 3.13 on Linux and Windows. This tests the actual artifact rather than relying only on source-directory imports. The integrity checker also validates the 780-pair matrix and declares the five omitted recomputable wind caches.
 
 - [Detailed local verification record](docs/VALIDATION.md)
 - [Current GitHub CI runs](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml)

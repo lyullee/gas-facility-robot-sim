@@ -1,46 +1,47 @@
-# v6 시험 조건과 지표
+# v6 protocol and metric definitions
 
-전체 설정은 `data/results/protocol.json`에 보관한다.
+[한국어](METHODS.ko.md) · Exact settings: `data/results/protocol.json`.
 
-| 항목 | 고정값 |
+| Parameter | Fixed setting |
 |---|---|
-| 시설·로봇 | 5개 시설 × Go2/G1 |
-| 누출·바람 | 시설당 12곳 × 2벡터, 메탄 30 g/h; 시설·바람별 비누출 1조건 |
-| 시간 | 60초 사전 확산 후 최대 240초 임무 |
-| 반복 | 센서 잡음 시드 17, 43, 89 |
-| 점 센서 | 1초 시정수, 잡음 표준편차 0.05 ppm, 문턱 0.55 ppm, 연속 2프레임 |
-| TDLAS | 30m 이내 첫 정적 표면 반사, 초당 8광선, 잡음 0.3 ppm·m, 문턱 5 ppm·m |
-| 재측정 | 3개 지점 × 각 3초 |
-| 접근 | 지상 관측지점 도착 후 5초 확인; 수평 이격 계획값 1m |
-| 근접 판정 | 절차 완료 후 최종 센서–실제 누출원 3D 거리 ≤1.5m |
-| 역추정 | 시설별 977개 후보, 공통 가우시안 템플릿, 레이저 적분 간격 0.10m |
+| Facilities / robots | Five procedural facilities × Go2/G1 |
+| Release / wind | Twelve prescribed leaks per facility, methane 30 g/h, two ambient wind vectors; one non-leak condition per facility/wind |
+| Time | 60 s gas prewarm, at most 240 s mission |
+| Repetitions | Sensor-noise seeds 17, 43, 89 |
+| Point sensor | 1 s response time, 0.05 ppm noise standard deviation, 0.55 ppm threshold for two consecutive frames |
+| TDLAS | First static reflective surface within 30 m, eight rays/s, 0.3 ppm·m noise, 5 ppm·m threshold |
+| Resurvey | Three stations, 3 s dwell each |
+| Approach | Ground observation-vantage arrival and 5 s confirmation; planned horizontal standoff 1 m |
+| Proximity criterion | Completed procedure and final sensor–true-source 3D distance ≤1.5 m |
+| Inverse estimate | 977 candidates per facility; shared nonnegative-amplitude Gaussian template; 0.10 m inverse ray quadrature |
 
-## 시험 수의 구분
+## Counts and paired execution
 
-- 누출 환경: `5 × 12 × 2 = 120종`
-- 비누출 환경: `5 × 1 × 2 = 10종`
-- 전체 환경: `130종`
-- 대응 비교: `130 × 2로봇 × 3잡음시드 = 780쌍`
-- 누출 비교: `120 × 2 × 3 = 720쌍`
-- 비누출 비교: `10 × 2 × 3 = 60쌍`
-- 방식별 실행 기록 목록: `780 × 2방식 = 1,560개`
+- Leak environments: `5 × 12 × 2 = 120`.
+- Non-leak environments: `5 × 1 × 2 = 10`.
+- Total environments: `130`.
+- Comparisons: `130 × 2 robots × 3 noise seeds = 780 pairs`.
+- Leak pairs: `120 × 2 × 3 = 720`; non-leak pairs: `10 × 2 × 3 = 60`.
+- Method-record index: `780 × 2 methods = 1,560 rows`.
 
-두 방식은 경보 전 물리 순찰을 공유하므로 1,560개의 독립 물리 실험을 처음부터 각각 실행한 것으로 표현하지 않는다. 보관 이력에는 공유 순찰 10개와 실제 경보 후 물리 분기 672개가 기록되어 있다. 3개 시드는 센서 잡음 반복이며 서로 다른 풍동·독립 난류 환경을 뜻하지 않는다.
+The two methods share physical patrol until first alarm. The recorded implementation used ten shared physical prefixes and 672 actual post-alarm branches. Therefore 1,560 records do not mean 1,560 independently restarted physical experiments or worlds. The three seeds change sensor noise, not independent turbulent weather realizations.
 
-## 지표의 의미
+Fixed patrol continues its original route and measures at the final patrol location until the common 240 s cap. Adaptive response selects three reachable measurement stations after alarm, revises its estimate, approaches an estimated observation position and confirms for 5 s. It can finish earlier or fail. New v6 policy training was not performed.
 
-**과반 검지**는 시설·로봇·누출·바람을 고정한 조건에서 잡음 시드 3회 중 2회 이상 경보가 발생한 경우다. 융합 검지의 분모 240은 누출 환경 120 × 로봇 2이다. 개별 누출 시험 720회와 같은 분모가 아니다.
+## Detection and approach
 
-**관측지점 접근 완료**는 로봇이 계획한 관측 위치까지 이동해 확인 절차를 마쳤다는 뜻이다. 그 위치가 실제 누출원 가까이에 있거나 추정이 정확하다는 뜻과 구분한다.
+**Majority detection** requires a positive alarm in at least two of the three noise repetitions at the same facility/robot/leak/wind. The fused detection denominator is 240 = 120 leak environments × two robots. It is different from 720 individual leak repetitions. API subsets with incomplete noise groups are not assigned a majority result.
 
-**위치 오차**는 추정 누출 좌표와 가스 생성에 지정한 정답 좌표의 3D 직선거리(m)다. 작을수록 정답에 가깝다. 로봇 이동 경로 오차나 센서 농도 오차가 아니다. 미검지로 추정이 없는 경우 오차를 0으로 처리하지 않는다.
+**Observation-vantage confirmation** means the robot completed resurvey and reached its planned viewing/measurement position. That position can be far from the actual source, especially at an upper vent. The **true-source 3D proximity** criterion is separately evaluated after procedure completion. Neither is a certified field-safety distance.
 
-**종료 시점 비교**는 고정 순찰의 종료와 적응 대응의 종료에서 각각 얻은 추정값을 비교한다. 적응 대응은 일찍 끝날 수 있으므로 측정 시간·이동 위치가 다르다. **동일 측정시각 비교**는 적응 대응이 끝난 시각까지 고정 순찰에 누적된 측정값으로 얻은 추정과 비교한다. 학습이 중간에 진행되어 앞뒤 시험의 모델이 달라지는 비교가 아니다.
+## Localization error and time matching
 
-계산하는 동안 새 측정값에 따라 누출 후보 순위가 바뀐다. 이는 한 시험 안에서의 상태 추정 갱신이며 ONNX 가중치 학습과 다르다. 최신 비교에서는 가중치 해시가 고정되어 있다.
+Position error is the 3D Euclidean distance in m between estimated and prescribed leak-source coordinates. It is not path-tracking error or concentration error. Missing estimates are not zeros and are excluded from common-estimate means with the included count retained.
 
-## 검증 범위
+**Endpoint comparison** uses each method's final estimate, possibly at different times. **Matched-measurement-time comparison** uses the fixed-patrol estimate accumulated until the adaptive method's last measurement. Noise/pose histories can differ after the alarm. This does not imply that the model learned between trials.
 
-이 결과는 소프트웨어의 가상 조건 내 비교다. 실제 로봇·실가스 누출·현장 센서 교정을 통한 물리 검증은 수행하지 않았다. 풍장에는 난류·부력·재순환·열 교환이 포함되지 않는다. 기화·공급 사례도 기체 메탄 누출이며 LNG 액체 유출·증발·저온 중가스 해석이 아니다. 레이저의 반사율·일사·습도·센서 자기 가림·실제 장비 오검출과 위치 추정의 SLAM 오차를 충분히 반영하지 않았다.
+Candidate ranks update within a trial as measurements accumulate. ONNX locomotion weights remain fixed. True release coordinates are used by forward gas generation and offline evaluation, not provided to station selection/navigation. However, the known candidate catalogue includes the true source; this gives an advantage over unconstrained discovery of an unknown defect.
 
-시험의 접근 거리 문턱은 공학적 안전거리나 방폭 인증을 대신하지 않는다. 계단·상부 벤트 등반, 실제 센서 탑재에 따른 질량·전력·통신 영향은 별도 검증 과제다.
+## Evidence limits
+
+This is a comparison within hypothetical software scenarios, without real robot/gas/sensor calibration validation. The wind approximation does not resolve turbulence, buoyancy, recirculation or heat exchange. Vaporizer/supply releases are gaseous methane, not LNG liquid spill, evaporation or cryogenic dense-gas physics. Reflection variability, weather effects, sensor self-occlusion, SLAM uncertainty and payload consequences are not comprehensively modeled. Ground results do not qualify stair or ladder access.

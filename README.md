@@ -1,132 +1,152 @@
 # Gas Facility Robot Inspection Simulator
 
-[![Verify source release](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml/badge.svg)](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml)
-[![Code license: GPL-3.0-only](https://img.shields.io/badge/code-GPL--3.0--only-blue.svg)](LICENSE)
+[![Checks](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml/badge.svg)](https://github.com/lyullee/gas-facility-robot-sim/actions/workflows/verify.yml)
+[![Code: GPL-3.0-only](https://img.shields.io/badge/code-GPL--3.0--only-blue.svg)](LICENSE)
 
-Research source and synthetic evaluation results for quadruped and humanoid gas-facility inspection, with an independently installed gas-simulation runtime.
+**Reusable Python analysis and archived synthetic evaluation for quadruped and humanoid gas-facility inspection.**
 
-**가스시설에 4족보행로봇·휴머노이드를 도입하기 전, 이동·검지·재측정·의심 설비 접근을 비교하는 연구용 시뮬레이션입니다.**
+Compare fixed patrol with post-alarm resurvey and observation-vantage approach for Unitree Go2 and G1. The study covers five procedural facilities, primarily gas pipelines. Physics research source connects MuJoCo, fixed ONNX locomotion policies, GADEN gas dispersion, point concentration and idealized remote methane line integrals.
 
-Maintainer: [Ugwiyeon Lee / lyullee](https://github.com/lyullee)
+[한국어 설명](README.ko.md) · [Quick start](QUICKSTART.md) · [Python API](docs/API_REFERENCE.md) · [User guide](docs/USER_GUIDE.md) · [Results](docs/RESULTS.md)
 
-배관을 주 대상으로 정압·계량, 저장탱크, 압축기, 기화·공급의 5개 가상 시설에서 Unitree Go2와 G1을 비교합니다. MuJoCo 동역학, 기존 ONNX 보행 정책, GADEN 가스 확산, 점 센서와 원격 레이저 메탄 센서(TDLAS)의 이상화 모델을 연결했습니다.
+| Item | Public alpha 0.1.0a1 |
+|---|---|
+| Distribution / import | `gas-facility-robot-sim` / `gas_facility_robot_sim` |
+| Command | `gas-facility-sim` or `python -m gas_facility_robot_sim` |
+| Python / core dependencies | Python 3.11+ / standard library only |
+| Included | Analysis APIs, full reviewed synthetic archive, five facility scenes, saved captures, research source |
+| External physics runtime | Separately installed GADEN/DDA, robot model originals, ONNX policies; no automatic download |
+| Code / original synthetic assets | GPL-3.0-only / CC BY 4.0 with retained third-party notices |
 
-> **현재 배포 범위: 연구 소스·절차적 시설 입력·보관 결과·대표 이미지.** 외부 정책 가중치, 로봇 메시 원본, 외부 시설 스캔, 실행 이미지와 전체 원시 궤적은 포함하지 않습니다. 결과 확인 도구는 Python 표준 라이브러리만으로 실행할 수 있습니다. 전체 물리 실험의 새 환경 재현과 실행 이미지 재배포는 [재현 범위](docs/REPRODUCIBILITY.md)와 [라이선스 검토](docs/LICENSE_AUDIT.md)를 먼저 확인하십시오.
+This release makes the archived study usable from a source checkout or installed wheel. It does not qualify a fresh installation of the complete physical experiment or a real robot. New policy training was not performed for v6.
 
 <!-- readme-navigation:start -->
-**이 문서에서**
+**On this page**
 
-- **기능과 범위** · [구현 범위](#구현-범위) · [저장소 구성](#저장소-구성)
-- **설치와 시작** · [바로 확인하기](#바로-확인하기) · [빠른 시작](QUICKSTART.md)
-- **검증 근거와 한계** · [보관된 v6 결과](#보관된-v6-결과) · [검증 기록](VALIDATION.md) · [적용 한계](LIMITATIONS.md)
-- **라이선스와 인용** · [라이선스·출처](#라이선스출처) · [인용 정보](CITATION.cff)
+- **Scope** · [Modules and contracts](#modules-and-contracts) · [What is included](#what-is-included)
+- **Getting started** · [Install](#install) · [First analysis](#first-analysis) · [Open a visual report](#open-a-visual-report)
+- **Evidence and limitations** · [Recorded results](#recorded-results) · [Verification](#verification) · [Model limits](#model-limits)
+- **License and citation** · [Rights and citation](#rights-and-citation)
 <!-- readme-navigation:end -->
 
-## 주요 문서
+## Install
 
-- [문서 안내](docs/README.md): 시스템·사용·실험 조건·출처를 목적별로 찾기
-- [시스템 기술 설명](docs/SYSTEM_OVERVIEW.md): 시설·로봇·센서·가스·경로 연결 구조
-- [사용 설명서](docs/USER_GUIDE_KO.md): 자료 확인, 결과 읽기, 외부 실행 환경 연결
-- [시험 조건](docs/METHODS.md) · [결과 해석](docs/RESULTS.md) · [재현 범위](docs/REPRODUCIBILITY.md)
-- [공개 변경 기록](CHANGELOG.md) · [외부 자산 고지](THIRD_PARTY_NOTICES.md)
+Clone and install the public source. No MuJoCo, ROS, ONNX or gas engine is needed for archive analysis.
 
-![가스배관 시설](docs/images/gas_pipeline-facility.png)
-
-## 구현 범위
-
-```mermaid
-flowchart LR
-  F[절차적으로 생성한 시설 형상] --> M[MuJoCo 이동·충돌]
-  P[기존 ONNX 보행 정책] --> M
-  F --> W[정상 퍼텐셜 유동 근사]
-  W --> G[GADEN 필라멘트 확산]
-  M --> S[점 센서·레이저 선적분 측정]
-  G --> S
-  S --> E[후보 누출 위치 추정]
-  E --> R[경보 후 3곳 재측정·관측지점 접근]
-  R --> M
-  S --> L[기록·대응 비교·평가]
+```bash
+git clone https://github.com/lyullee/gas-facility-robot-sim.git
+cd gas-facility-robot-sim
+python -m venv .venv
 ```
 
-| 구분 | 내용 |
-|---|---|
-| 주요 시설 | 가스배관, 정압·계량, 저장탱크, 압축기, 기화·공급 |
-| 로봇 | Go2 4족보행로봇, G1 휴머노이드의 시뮬레이션 모델 |
-| 누출 | 시설별 대표 12곳, 메탄 30 g/h; 별도 비누출 조건 |
-| 바람 | 고정 벡터 2종: SE `(0.7396, -0.3259)`, NW `(-0.8675, 1.0693)` m/s |
-| 비교 방식 | 최대 240초 고정 순찰 / 경보 후 주변 3곳 재측정·의심 설비 관측지점 접근 |
-| 반복 | 센서 잡음 시드 17·43·89; 독립 난류 반복과 구분 |
-| 보행 학습 | 최신 v6 비교에서는 신규 학습 없음. 기존 정책 가중치 고정 |
-| 시험 범위 | 지상 이동. 최신 결과에 계단·사다리 등반 검증은 포함하지 않음 |
+Activate with `source .venv/bin/activate` on Linux/macOS or `.\.venv\Scripts\Activate.ps1` on Windows PowerShell, then:
 
-`rotterdam`이라는 과거 작업 폴더명이 일부 코드와 경로에 남아 있지만, **공개된 5개 시설 입력은 외부 Rotterdam 스캔의 공개본이 아닙니다.** 시설 생성 코드, 충돌 XML과 입력 해시를 함께 제공합니다. 밀집 플랜트와 Galp 예비 사례는 최신 비교 대상에서 제외했습니다.
+```bash
+python -m pip install .
+gas-facility-sim info
+gas-facility-sim verify
+```
 
-## 보관된 v6 결과
+Wheels and source archives are supplied through [GitHub Releases](https://github.com/lyullee/gas-facility-robot-sim/releases). To install a downloaded wheel offline, check its digest against the accompanying `SHA256SUMS`, then use `python -m pip install --no-index --no-deps path/to/the.whl`. The wheel contains the reviewed public source/data and notices; it contains no external physics engine or policy weights. No PyPI publication or DOI is claimed.
 
-| 지표 | 결과 | 읽는 방법 |
-|---|---:|---|
-| 환경 조건 | 130종 | 누출 120종 + 비누출 10종 |
-| 대응 비교 | 780쌍 | 환경 130 × 로봇 2 × 잡음 시드 3; 한 쌍에 두 방식 포함 |
-| 누출 비교 | 720쌍 | 누출 120 × 로봇 2 × 시드 3 |
-| 융합 검지 | 224/240 조건 | 누출 120 × 로봇 2, 시드 3회 중 2회 이상 검지. 두 방식 동일 |
-| 재측정·관측지점 접근·확인 완료 | 632/720회 | 재측정 3곳 + 관측지점 도착 + 5초 확인 |
-| 위 절차 및 실제 누출원 근접 | 441/720회 | 최종 센서–정답 누출원 3D 거리가 1.5m 이내 |
-| 비누출 오경보 | 각 방식 0/60회 | 이 가상 시험에 한함; 현장 오경보율 추정치가 아님 |
-| 에피소드 목록 | 1,560개 | 780쌍 × 2방식의 실행 기록 목록; 독립 환경 수가 아님 |
+## First analysis
 
-경보 전 경로·신호를 공유하므로 두 방식의 **최초 융합 검지 수는 설계상 같습니다.** 재측정은 경보 이후의 위치 추정과 접근을 평가하는 기능입니다. 전체 평균 위치 오차가 줄어도 배관 사례는 Go2 `0.325 → 0.506m`, G1 `0.267 → 0.460m`로 증가했습니다. 종료 시각이 다른 비교와 동일 측정시각 비교를 구분한 상세 결과는 [RESULTS.md](docs/RESULTS.md)에 있습니다.
+The same functions can be called from your application, notebook or script without starting a server or simulator:
 
-| Go2 — 배관 최종 저장 자세 | G1 — 배관 최종 저장 자세 |
+```python
+from gas_facility_robot_sim import load_trials, summarize_trials
+
+trials = load_trials()                 # bundled v6 paired-record JSON
+result = summarize_trials(trials)      # pure analysis of supplied records
+print(result["paired_comparisons"])    # 780
+print(result["procedure_confirmed"])   # 632
+print(result["verified_3d_approaches"]) # 441
+
+pipeline = [r for r in trials if r["facility"] == "gas_pipeline"]
+for row in summarize_trials(pipeline)["by_facility_robot"]:
+    print(row["robot"], row["fixed_endpoint_error_m"], row["adaptive_endpoint_error_m"])
+```
+
+The pipeline output retains the worse adaptive localization: Go2 approximately `0.325 → 0.506 m`, G1 `0.267 → 0.460 m`. You can pass your own unique v6-format records or a subset. A partial set of noise seeds is explicitly excluded from majority-condition counts. See the [API contracts](docs/API_REFERENCE.md) and [complete example](examples/first_analysis.py).
+
+## Modules and contracts
+
+| Module / function | Input | Output and units |
+|---|---|---|
+| `archive.load_trials(path=None, root=None)` | Optional v6 JSON file or explicit public project root | Paired record list; missing estimates remain `null`/`None` |
+| `analysis.summarize_trials(records)` | Unique complete records or a subset | Counts, eligible three-seed majority groups, matched endpoint/equal-time errors in m |
+| `archive.facility_catalog(root=None)` | Optional explicit public archive root | Five scene/collision paths, facility definitions and 12 source coordinates per facility, m |
+| `archive.verify_archive(root=None)` | Public archive root or installed bundle | Declared payload hash check; not a signature or legal certification |
+| `report.write_report(output, root=None)` | New HTML output path | Standalone offline report with 15 saved renders and retained Unitree attribution |
+| `runtime/`, `research/` adapters | Separately supplied physical runtime and versioned inputs | Physical execution/research code; fresh-environment full replay remains unqualified |
+
+The installed APIs use the same reviewed archive as the repository. They can be combined with other software without importing physics libraries. The project does not silently replace the external gas runtime with a different model.
+
+## Open a visual report
+
+```bash
+gas-facility-sim report --output work/inspection-report.html
+```
+
+Open the generated file in a browser. It contains the five facility views, saved Go2/G1 final-pose images and position-error comparisons. All images are embedded; no CDN or web server is needed. These are archived captures, not a live physics run. Existing output files are not overwritten.
+
+![Procedural pipeline facility](docs/images/gas_pipeline-facility.png)
+
+| Saved Go2 pose | Saved G1 pose |
 |---|---|
 | ![Go2](docs/images/gas_pipeline_go2_final.png) | ![G1](docs/images/gas_pipeline_g1_final.png) |
 
-이미지는 미리 정한 시나리오 01·SE 바람·시드 17의 저장 자세입니다. 전체 결과를 대표하는 성공률 그림으로 해석하지 않습니다. Unitree 모델 출처·라이선스는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 표시했습니다.
+Poses are from the predetermined scenario 01, SE wind, seed17, not success-selected examples. Unitree model attribution and its complete BSD notice accompany the images.
 
-## 바로 확인하기
+## Recorded results
 
-Python 3.11 이상, 추가 패키지 설치 없이:
+Five facilities × 12 leaks × two wind vectors at **30 g/h methane**, plus a non-leak condition per facility/wind. Facilities are pipeline, regulation/metering, tank storage, compression and vaporizer/supply. Dense-plant and historical Galp/Rotterdam scans are excluded from the active benchmark.
+
+| Quantity | Recorded result | Meaning |
+|---|---:|---|
+| Environments | 130 | 120 leak + 10 non-leak combinations |
+| Paired comparisons | 780 | 130 × two robots × three sensor-noise seeds; two methods per pair |
+| Leak / non-leak pairs | 720 / 60 | Shared pre-alarm patrols; not independent physical runs per method |
+| Initial fused detection | 224/240 in both methods | Majority of three seeds, across 120 leak environments × two robots |
+| Resurvey/vantage confirmation | 632/720 | Three resurvey stations, observation-vantage arrival and confirmation |
+| Procedure plus true 3D proximity | 441/720 | Final sensor within 1.5 m of the prescribed source after procedure completion |
+| Non-leak alarms | 0/60 per method | Synthetic test result; not an estimated field false-alarm rate |
+| Episode index | 1,560 rows | Two records per pair, not independent worlds or complete policy-training data |
+
+The first alarm is identical by construction because the two methods share patrol until alarm. Over the 672 pairs with estimates in both methods, trial-weighted endpoint error is **0.792 → 0.422 m**. At the same measurement time it is **0.471 → 0.422 m**. Pipeline errors increase for both robots. Full per-facility results and denominators are in [RESULTS.md](docs/RESULTS.md), with [METHODS.md](docs/METHODS.md) defining each metric.
+
+## Verification
+
+From a source checkout after installation:
 
 ```bash
-python scripts/summarize_results.py
 python scripts/verify_release.py
 python -m unittest discover -s tests -v
+gas-facility-sim summarize
 ```
 
-이 명령은 저장 결과를 다시 집계하고 공개 파일의 해시·실험 행렬·반입 금지 파일을 확인합니다. **새 물리 시뮬레이션을 실행하지 않습니다.** 새 물리 계산 절차와 미검증 항목은 [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md)에 있습니다.
+CI checks archive consistency, public API contracts, an actual wheel installation outside the checkout, and the offline report. Tests distinguish incomplete noise groups, duplicate pairs and missing estimates. [Validation](VALIDATION.md) separates software/artifact checks, existing-runtime integration and unperformed field validation.
 
-## 저장소 구성
+## What is included
 
 ```text
-runtime/       초기 배관 실행기, 센서 모델, GADEN C++ 연결 소스
-research/      v3~v6 연구 코드와 원인 분석·경로 보완·평가 스크립트
-reporting/     기존 보고서 생성 코드 (과거 경로·입력 의존성 유지)
-data/facilities/  5개 절차적 시설, 충돌·격자·누출 후보·고정 경로 입력
-data/results/     v6 비교 결과, 프로토콜, 에피소드 목록, 실행 이력
-docs/          시스템 설명, 결과 해석, 재현 범위, 자산·라이선스 검토
-environment/   관측한 패키지 버전, 정책 해시, 외부 의존성 참조
-scripts/       저장 결과 확인 및 로컬 입력 배치 도구
-tests/         결과 집계의 독립 검증
-LICENSES/      필요한 외부 라이선스 고지
+src/gas_facility_robot_sim/  composable archive, analysis, report and CLI modules
+data/facilities/            five procedural GLB/XML/grid/source/task inputs
+data/results/               v6 paired records, exports, protocol and provenance
+runtime/ research/          historical and current external-runtime source
+reporting/                  preserved report generators with historical dependencies
+examples/ tests/ scripts/   executable examples, contract tests, archive checks
+docs/ environment/ LICENSES/ guides, limits, fixed external references and notices
 ```
 
-## 연구 적용 한계
+See the [documentation index](docs/README.md), [system description](docs/SYSTEM_OVERVIEW.md), [change record](CHANGELOG.md) and [research continuation guide](docs/CONTINUATION.md). The wheel bundles only manifest-reviewed public files, retaining sources and license notices. It does not bundle your working directory, download cache, private material or an external executable.
 
-시설은 실제 현장 실측 모델이나 설계 도면이 아닌 가정한 시험 형상입니다. 바람은 정상 퍼텐셜 유동 근사이며 난류·부력·압축성 유동을 검증하지 않았습니다. 센서는 이상화했으며 실제 장비 교정이나 현장 실험으로 검증하지 않았습니다. 위치 추정은 정답 위치를 포함한 유한 후보 목록과 정확한 로봇 위치를 사용합니다. `1.5m`는 시험 판정 기준으로, 안전 접근 거리나 인증 기준이 아닙니다.
+## Model limits
 
-검지·접근 결과만으로 실제 위험구역 투입, 방폭 적합성, 계단 보행 또는 현장 안전 성능을 입증하지 않습니다. 현장 도입 사전검토와 후속 실증 설계에 활용하는 연구 자료입니다.
+Facilities are hypothetical procedural scenes. Flow is a steady potential-flow approximation; turbulence, buoyancy and calibrated field sensor behavior are not validated. Localization uses exact robot position and 977 candidates including the true source. Vantage arrival is not proof of true-source proximity. The 1.5 m threshold is an evaluation rule, not a safe approach distance. v6 covers ground locomotion, not qualified stair or ladder access. No new v6 locomotion training or complete fresh-environment replay was performed. See [LIMITATIONS.md](LIMITATIONS.md) and [external runtime integration](docs/EXTERNAL_RUNTIME.md).
 
-## 라이선스·출처
+## Rights and citation
 
-신규 작성 프로젝트 코드의 공개 구성은 **GPL-3.0-only**, 프로젝트 문서·순수 합성 수치·절차적 시설 자산은 별도 표시가 없는 한 **CC BY 4.0**으로 정리했습니다. 원저작물과 외부 모델을 사용한 이미지에는 해당 권리가 유지되며, 아래 문서가 적용 범위를 정합니다.
+Maintainer: **Ugwiyeon Lee (lyullee)**. Original project code: [GPL-3.0-only](LICENSE). Original synthetic geometry, numeric results and prose: CC BY 4.0 within [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Unitree-derived render appearance retains its vendor BSD notice. External components retain their own rights. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [asset provenance](docs/ASSET_PROVENANCE.md) and [license review](docs/LICENSE_AUDIT.md).
 
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): 파일별 적용 범위와 저작권 표시
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): 외부 코드·모델·정책·데이터 출처
-- [LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md): 확인한 권한, 미해결 사항, 제외한 파일
-- [ASSET_PROVENANCE.md](docs/ASSET_PROVENANCE.md): 절차적 시설과 과거 외부 모델의 구분
-- [PUBLICATION.md](docs/PUBLICATION.md): GitHub 게시 절차와 배포 범위
-
-라이선스는 비상업적 용도로 제한하지 않습니다. 비상업적 사용 의도와 외부 저작물의 재배포 허가는 별개의 사항입니다. 기관 명의 승인·공동저작권·제3자 권리의 존재는 이 기술 검토만으로 확정하지 않습니다. 이 프로젝트는 Unitree, MAPIR 또는 소속기관의 공식 배포물이 아닙니다.
-
-### English summary
-
-Research source and archived simulation results for pre-deployment evaluation of quadruped and humanoid gas-facility inspection. Five procedural facilities, two fixed wind vectors and twelve methane leak positions compare fixed patrol with post-alarm resurvey and observation-vantage approach. The v6 dataset contains 780 paired comparisons, not 780 independent worlds. No new locomotion policy training was performed for v6. External weights, vendor mesh originals, third-party scans and runnable images are excluded. Full physical replay from a fresh environment has not been verified for this source release.
+GADEN/DDA source, compiled libraries, policy weights, original robot meshes, third-party site scans, fonts and existing PDFs are excluded. The source/wheel release does not authorize a future bundled external runtime. This is independent research software, not an official Unitree, MAPIR or institutional product. Cite the exact version/commit using [CITATION.cff](CITATION.cff), and cite upstream methods separately where used.

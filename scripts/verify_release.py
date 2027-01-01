@@ -22,11 +22,15 @@ SECRET_PATTERNS = [re.compile(x) for x in (
 )]
 
 
+def generated_path(relative):
+    return any(x in relative.parts for x in ('.git', '__pycache__', 'work', 'build', 'dist', '.venv', '.pytest_cache', 'wheelhouse')) or any(x.endswith('.egg-info') for x in relative.parts)
+
+
 def verify(root=ROOT):
     errors, checked = [], 0
     for p in sorted(root.rglob('*')):
         relative = p.relative_to(root)
-        if '.git' in relative.parts or '__pycache__' in relative.parts or relative.parts[0] == 'work':
+        if generated_path(relative):
             continue
         if p.is_symlink():
             errors.append(f'symlink prohibited: {relative}'); continue
@@ -61,7 +65,7 @@ def verify(root=ROOT):
         p = root / row['path']; expected_paths.add(row['path'])
         if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != row['sha256']:
             errors.append(f'hash mismatch or missing: {row["path"]}')
-    actual_paths = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and not any(x in p.relative_to(root).parts for x in ('.git', '__pycache__', 'work')) and p.name != 'release-manifest.json'}
+    actual_paths = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and not generated_path(p.relative_to(root)) and p.name != 'release-manifest.json'}
     if actual_paths != expected_paths:
         errors.append('release manifest file set mismatch')
     records = json.loads((root / 'data/results/paired-results-enriched.json').read_text(encoding='utf-8-sig'))

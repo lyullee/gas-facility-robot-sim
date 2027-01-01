@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this research source and the exact version or commit used. Cite GADEN and the robot/model providers separately."
 title: "Gas Facility Robot Inspection Simulator: procedural facilities and paired post-alarm resurvey study"
 type: software
+version: 0.1.0a1
 repository-code: https://github.com/lyullee/gas-facility-robot-sim
 authors:
   - family-names: Lee

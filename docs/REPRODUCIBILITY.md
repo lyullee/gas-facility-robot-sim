@@ -16,10 +16,13 @@
 Python 3.11 이상이면 추가 라이브러리·로봇·Docker 없이 다음을 실행한다.
 
 ```bash
+python -m pip install .
 python scripts/summarize_results.py
 python scripts/verify_release.py
 python -m unittest discover -s tests -v
 ```
+
+공개 버전 0.1.0a1은 표준 라이브러리 기반 모듈을 설치하며 물리 엔진을 설치하지 않는다. 소스 폴더 밖에서는 `gas-facility-sim info`, `verify`, `summarize`, `report --output ...`로 설치된 자료를 사용할 수 있다. wheel에는 해시 목록에 있는 공개 소스·합성 자료·고지만 복사되며, DDA·GADEN 실행 라이브러리·로봇 원본·가중치는 들어가지 않는다. API 계약과 독립 예제는 [API_REFERENCE.md](API_REFERENCE.md)에 있다.
 
 확인 도구는 780쌍의 유일성, 누출·비누출 분모, 두 방식의 경보 짝, 원 실험 입력 해시와 공개 파일 해시를 검사한다. 결과 집계 테스트는 별도 내보내기한 조건별 CSV와 대조한다. 이 작업은 원시 물리 실험이 올바른 현실을 표현하는지 검증하는 것은 아니다.
 

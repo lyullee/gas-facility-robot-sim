@@ -1,17 +1,18 @@
-# 문서 안내
+# Documentation
 
-| 목적 | 문서 |
+| Goal | Document |
 |---|---|
-| 처음 받아 결과를 확인 | [빠른 시작](../QUICKSTART.md), [사용 설명서](USER_GUIDE_KO.md) |
-| 시스템 기능과 구현 구조 | [시스템 설명](SYSTEM_OVERVIEW.md) |
-| 조건·단위·시험 수·판정 기준 | [시험 방법](METHODS.md) |
-| 검지·위치 오차·접근의 결과 해석 | [결과](RESULTS.md) |
-| 무엇을 실제 검사했는지 확인 | [검증 개요](../VALIDATION.md), [상세 기록](VALIDATION.md) |
-| 외부 엔진을 연결해 새 계산 준비 | [외부 설치 연결](EXTERNAL_RUNTIME.md), [재현 범위](REPRODUCIBILITY.md) |
-| 모델 적용 범위 확인 | [한계](../LIMITATIONS.md) |
-| 시설·이미지·수치 자료의 출처 | [자산 출처](ASSET_PROVENANCE.md) |
-| 이용·재배포 조건 | [적용 범위](../LICENSE_SCOPE.md), [외부 고지](../THIRD_PARTY_NOTICES.md), [검토](LICENSE_AUDIT.md) |
-| 개발 변경·인용 | [변경 기록](../CHANGELOG.md), [CITATION.cff](../CITATION.cff) |
-| 후속 공개 구성 유지 | [게시 및 배포 경계](PUBLICATION.md) |
+| Install and get a first result | [Quick start](../QUICKSTART.md), [user guide](USER_GUIDE.md) |
+| Call modules from your own software | [API contracts](API_REFERENCE.md), [example](../examples/first_analysis.py) |
+| Understand the implemented system | [System description](SYSTEM_OVERVIEW.md) |
+| Conditions, units, denominators and decisions | [Methods](METHODS.md) · [한국어](METHODS.ko.md) |
+| Interpret detection, error and approach | [Results](RESULTS.md) · [한국어](RESULTS.ko.md) |
+| Check the evidence | [Verification overview](../VALIDATION.md), [local check record](VALIDATION.md) |
+| Connect a separately installed engine | [External runtime](EXTERNAL_RUNTIME.md), [reproduction scope](REPRODUCIBILITY.md) |
+| Apply the model appropriately | [Limitations](../LIMITATIONS.md) |
+| Continue research | [Continuation](CONTINUATION.md), [change log](../CHANGELOG.md) |
+| Locate asset provenance and rights | [Provenance](ASSET_PROVENANCE.md), [license scope](../LICENSE_SCOPE.md), [third-party notices](../THIRD_PARTY_NOTICES.md), [audit](LICENSE_AUDIT.md) |
+| Cite and maintain publication | [CITATION.cff](../CITATION.cff), [publication boundary](PUBLICATION.md) |
+| Review corrective work | [Account-wide review](REPOSITORY_REVIEW.md) |
 
-외부 GADEN/DDA·정책 가중치·로봇 메시·전체 원시 궤적을 문서 링크만으로 다운로드할 수 있다고 가정하지 않는다. 저장 결과와 실제 물리 계산의 재현 경로는 구분한다.
+[한국어 사용 설명서](USER_GUIDE_KO.md) and the preserved technical audit documents provide additional Korean detail. The installed archive/API path is distinct from new physical execution; external resources are not implicitly present because a document links them.

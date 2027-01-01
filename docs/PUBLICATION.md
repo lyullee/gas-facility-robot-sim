@@ -10,6 +10,8 @@
 
 권장 topics: `robotics`, `mujoco`, `gas-detection`, `methane`, `quadruped`, `humanoid`, `simulation`, `reproducible-research`.
 
+공개 패키지는 `gas-facility-robot-sim`, import는 `gas_facility_robot_sim`, CLI는 `gas-facility-sim`이다. GitHub alpha 릴리스에는 검토한 순수 Python wheel·소스 배포물·SHA256SUMS를 제공한다. 기본 README는 영문이며 한국어 문서는 `README.ko.md`에 둔다. PyPI나 DOI 게시를 완료한 것으로 표시하지 않는다.
+
 ## 배포 경계
 
 이번에는 프로젝트 소스와 합성 입력·결과·대표 PNG만 공개한다. 외부 코드 설치는 링크와 고정 버전으로 안내한다. DDA·GADEN·정책 가중치·로봇 메시 원본·외부 시설 스캔·서버 폰트·실행 이미지의 복사본을 넣지 않는다. **GPL 표시를 지우거나 MIT로 바꾸어 연결부의 의무를 피하는 방식으로 배포하지 않는다.**
@@ -20,6 +22,8 @@
 
 ```bash
 python scripts/verify_release.py
+python scripts/check_docs.py
+python -m pip install .
 python -m unittest discover -s tests -v
 git status --short
 git diff --cached --stat
